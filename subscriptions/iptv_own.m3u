@@ -14,7 +14,7 @@ https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-40
 #EXTINF:-1 group-title="央视",CCTV7
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV8
-https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
+mitv://generationnexxxt.com:19806/7c422f17b94c47928316bba288c64a25
 #EXTINF:-1 group-title="央视",CCTV9
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvjilu_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV10
@@ -26,7 +26,7 @@ https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200
 #EXTINF:-1 group-title="央视",CCTV13新闻频道
 https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV14
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvchild_1/index.m3u8?b=200-4000
+mitv://generationnexxxt.com:19806/5ce5a7ff03b541cc8ef405312b4fec09
 #EXTINF:-1 group-title="央视",CCTV15
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV17
@@ -306,7 +306,7 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="国际频道",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="国际频道",浙江国际
-http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 group-title="国际频道",湖南国际
 http://175.0.51.26:8899/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="国际频道",香港国际财经台
@@ -413,6 +413,10 @@ http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032344/index.
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3
 #EXTINF:-1 group-title="地方",法治天地
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001195/index.m3u8
+#EXTINF:-1 group-title="地方",洛阳新闻综合
+https://live.lytv.com.cn/live/LYTV1.m3u8
+#EXTINF:-1 group-title="地方",洛阳科教
+https://live.lytv.com.cn/live/LYTV2.m3u8
 #EXTINF:-1 group-title="地方",浙江公共新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江少儿
@@ -1679,6 +1683,8 @@ mitv://generationnexxxt.com:19806/d24f18e610d248b7a450d29492b37ebf
 mitv://generationnexxxt.com:19806/b97979cec8d74feebc370f3470cc06c6
 #EXTINF:-1 group-title="其他",法治天地 8M
 http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/fztd8m/8000000/mnf.m3u8
+#EXTINF:-1 group-title="其他",洛阳文旅
+https://live.lytv.com.cn/live/LYTV3.m3u8
 #EXTINF:-1 group-title="其他",浙江新闻
 http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 group-title="其他",淳安电视台

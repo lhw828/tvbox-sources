@@ -258,6 +258,7 @@ Z频道,mitv://generationnexxxt.com:19806/8789d946039740bda334150ac3138166
 民视新闻台,mitv://generationnexxxt.com:19806/d24f18e610d248b7a450d29492b37ebf
 民视第一台,mitv://generationnexxxt.com:19806/b97979cec8d74feebc370f3470cc06c6
 法治天地 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/fztd8m/8000000/mnf.m3u8
+洛阳文旅,https://live.lytv.com.cn/live/LYTV3.m3u8
 浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 淳安电视台,https://wtmtylive.yunshicloud.com/tbziu1/ad592j.m3u8?zzhed
 淳安电视台「老刘备」,https://wtmtyoutlive.watonemt.com/f2p7vq/lf76v9.m3u8?zzhed
