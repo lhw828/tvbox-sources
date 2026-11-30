@@ -149,7 +149,9 @@ def curl_check(url, timeout=12):
             url, tmp.name, timeout, 'Mozilla/5.0 (Linux; Android 10)')
         # 部分影视仓配置站对浏览器 UA 返回 HTML 落地页, 仅 okhttp(电视内核) UA 返回真 JSON。
         # 仅在拿到 HTML 落地页时换 UA 重测, 不影响其余正常源。
-        if code == 200 and body.lstrip()[:1] == '<' and '<html' in body[:500].lower():
+        # 注意: 落地页可能带 UTF-8 BOM(\ufeff), lstrip() 默认不去掉它, 需显式剥离后再判断。
+        stripped = body.lstrip('\ufeff \t\r\n')
+        if code == 200 and stripped[:1] == '<' and '<html' in body[:1000].lower():
             code, t, size, final, body = _curl_fetch(url, tmp.name, timeout, 'okhttp/3.12.0')
         result = {'ok': False, 'code': 0, 'latency': 99, 'size': 0}
         if code or size:

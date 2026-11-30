@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-11-30 00:32:51 CST",
-  "total": 239,
+  "collected_at": "2026-11-30 21:02:58 CST",
+  "total": 236,
   "seeds": [
     {
       "id": "duocang",
@@ -10,7 +10,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:10 CST",
+      "fetched_at": "2026-11-30 20:56:12 CST",
       "depth": 0
     },
     {
@@ -21,7 +21,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:10 CST",
+      "fetched_at": "2026-11-30 20:56:13 CST",
       "depth": 0
     },
     {
@@ -31,8 +31,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectTimeout: HTTPSConnectionPool(host",
-      "fetched_at": "2026-11-30 00:29:31 CST",
+      "fetch_status": "ProxyError: HTTPSConnectionPool(host='xn",
+      "fetched_at": "2026-11-30 20:56:23 CST",
       "depth": 0
     },
     {
@@ -42,8 +42,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-11-30 00:29:51 CST",
+      "fetch_status": "502",
+      "fetched_at": "2026-11-30 20:56:34 CST",
       "depth": 0
     },
     {
@@ -54,7 +54,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:52 CST",
+      "fetched_at": "2026-11-30 20:56:34 CST",
       "depth": 0
     },
     {
@@ -65,7 +65,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:52 CST",
+      "fetched_at": "2026-11-30 20:56:35 CST",
       "depth": 0
     },
     {
@@ -76,7 +76,7 @@
       "adult": true,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:52 CST",
+      "fetched_at": "2026-11-30 20:56:36 CST",
       "depth": 0
     },
     {
@@ -87,7 +87,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:53 CST",
+      "fetched_at": "2026-11-30 20:56:37 CST",
       "depth": 0
     },
     {
@@ -98,7 +98,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:53 CST",
+      "fetched_at": "2026-11-30 20:56:38 CST",
       "depth": 0
     },
     {
@@ -109,7 +109,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:53 CST",
+      "fetched_at": "2026-11-30 20:56:40 CST",
       "depth": 0
     },
     {
@@ -119,8 +119,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:53 CST",
+      "fetch_status": "直连成功",
+      "fetched_at": "2026-11-30 20:56:42 CST",
       "depth": 0
     },
     {
@@ -131,7 +131,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:56 CST",
+      "fetched_at": "2026-11-30 20:56:54 CST",
       "depth": 0
     },
     {
@@ -142,7 +142,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:57 CST",
+      "fetched_at": "2026-11-30 20:56:54 CST",
       "depth": 0
     },
     {
@@ -153,7 +153,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:29:58 CST",
+      "fetched_at": "2026-11-30 20:56:56 CST",
       "depth": 0
     },
     {
@@ -162,9 +162,9 @@
       "url": "http://ai.xn--4kq62z5rby2qupq9ub.top",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:01 CST",
+      "fetch_ok": false,
+      "fetch_status": "ProxyError: HTTPConnectionPool(host='127",
+      "fetched_at": "2026-11-30 20:56:59 CST",
       "depth": 0
     },
     {
@@ -173,9 +173,9 @@
       "url": "http://new.王二小放牛娃.top",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:02 CST",
+      "fetch_ok": false,
+      "fetch_status": "404",
+      "fetched_at": "2026-11-30 20:57:08 CST",
       "depth": 0
     },
     {
@@ -184,9 +184,9 @@
       "url": "http://new.999888123.xyz",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:03 CST",
+      "fetch_ok": false,
+      "fetch_status": "530",
+      "fetched_at": "2026-11-30 20:57:21 CST",
       "depth": 0
     },
     {
@@ -195,9 +195,9 @@
       "url": "http://new.999888987.xyz",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:04 CST",
+      "fetch_ok": false,
+      "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
+      "fetched_at": "2026-11-30 20:58:20 CST",
       "depth": 0
     },
     {
@@ -208,7 +208,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:04 CST",
+      "fetched_at": "2026-11-30 20:58:26 CST",
       "depth": 0
     },
     {
@@ -217,9 +217,9 @@
       "url": "http://tvbox.王二小放牛娃.top",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:06 CST",
+      "fetch_ok": false,
+      "fetch_status": "ReadTimeout: HTTPSConnectionPool(host='w",
+      "fetched_at": "2026-11-30 20:58:46 CST",
       "depth": 0
     },
     {
@@ -228,9 +228,9 @@
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:07 CST",
+      "fetch_ok": false,
+      "fetch_status": "ProxyError: HTTPConnectionPool(host='127",
+      "fetched_at": "2026-11-30 20:58:51 CST",
       "depth": 0
     },
     {
@@ -239,9 +239,9 @@
       "url": "http://tv.999888987.xyz",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:10 CST",
+      "fetch_ok": false,
+      "fetch_status": "ProxyError: HTTPConnectionPool(host='127",
+      "fetched_at": "2026-11-30 20:58:56 CST",
       "depth": 0
     },
     {
@@ -250,9 +250,9 @@
       "url": "http://tv.999888123.xyz",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:12 CST",
+      "fetch_ok": false,
+      "fetch_status": "ReadTimeout: HTTPSConnectionPool(host='w",
+      "fetched_at": "2026-11-30 20:59:22 CST",
       "depth": 0
     },
     {
@@ -263,7 +263,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:13 CST",
+      "fetched_at": "2026-11-30 20:59:50 CST",
       "depth": 0
     },
     {
@@ -274,7 +274,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:13 CST",
+      "fetched_at": "2026-11-30 20:59:58 CST",
       "depth": 0
     },
     {
@@ -285,7 +285,62 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:14 CST",
+      "fetched_at": "2026-11-30 20:59:58 CST",
+      "depth": 0
+    },
+    {
+      "id": "ysc_one",
+      "name": "影视仓官方(one)",
+      "url": "https://700sjro44343.vicp.fun/240731/one/",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:00 CST",
+      "depth": 0
+    },
+    {
+      "id": "ysc_com",
+      "name": "影视仓.com",
+      "url": "http://www.影视仓.com",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:01 CST",
+      "depth": 0
+    },
+    {
+      "id": "ysc_net",
+      "name": "影视仓.net",
+      "url": "http://www.影视仓.net",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:09 CST",
+      "depth": 0
+    },
+    {
+      "id": "okys_com",
+      "name": "OK影视.com",
+      "url": "http://www.ok影视.com",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:14 CST",
+      "depth": 0
+    },
+    {
+      "id": "ysc_duo",
+      "name": "影视仓多仓(duo)",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/duo.txt",
+      "kind": "list",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:14 CST",
       "depth": 0
     },
     {
@@ -296,7 +351,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:15 CST",
+      "fetched_at": "2026-11-30 21:00:15 CST",
       "depth": 0
     },
     {
@@ -307,7 +362,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:16 CST",
+      "fetched_at": "2026-11-30 21:00:15 CST",
       "depth": 0
     },
     {
@@ -318,7 +373,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:30:20 CST",
+      "fetched_at": "2026-11-30 21:00:15 CST",
       "depth": 0
     },
     {
@@ -327,9 +382,9 @@
       "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
       "kind": "single",
       "adult": false,
-      "fetch_ok": false,
-      "fetch_status": "ConnectTimeout: HTTPConnectionPool(host=",
-      "fetched_at": "2026-11-30 00:30:42 CST",
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:15 CST",
       "depth": 0
     },
     {
@@ -340,7 +395,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:02 CST",
+      "fetched_at": "2026-11-30 21:00:16 CST",
       "depth": 0
     },
     {
@@ -351,7 +406,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:03 CST",
+      "fetched_at": "2026-11-30 21:00:16 CST",
       "depth": 0
     },
     {
@@ -360,9 +415,9 @@
       "url": "https://11405.kstore.space/xiaye/qk4k.json",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:03 CST",
+      "fetch_ok": false,
+      "fetch_status": "401",
+      "fetched_at": "2026-11-30 21:00:17 CST",
       "depth": 0
     },
     {
@@ -373,7 +428,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:04 CST",
+      "fetched_at": "2026-11-30 21:00:18 CST",
       "depth": 0
     },
     {
@@ -382,9 +437,9 @@
       "url": "https://9763.kstore.vip/aowu.json",
       "kind": "single",
       "adult": false,
-      "fetch_ok": false,
-      "fetch_status": "ReadTimeout: HTTPSConnectionPool(host='9",
-      "fetched_at": "2026-11-30 00:31:25 CST",
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-11-30 21:00:18 CST",
       "depth": 0
     },
     {
@@ -395,7 +450,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:45 CST",
+      "fetched_at": "2026-11-30 21:00:20 CST",
       "depth": 0
     },
     {
@@ -406,7 +461,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:47 CST",
+      "fetched_at": "2026-11-30 21:00:21 CST",
       "depth": 0
     },
     {
@@ -417,7 +472,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:48 CST",
+      "fetched_at": "2026-11-30 21:00:21 CST",
       "depth": 0
     },
     {
@@ -428,7 +483,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:48 CST",
+      "fetched_at": "2026-11-30 21:00:22 CST",
       "depth": 0
     },
     {
@@ -439,7 +494,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:48 CST",
+      "fetched_at": "2026-11-30 21:00:22 CST",
       "depth": 0
     },
     {
@@ -450,7 +505,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:49 CST",
+      "fetched_at": "2026-11-30 21:00:23 CST",
       "depth": 0
     },
     {
@@ -461,7 +516,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:49 CST",
+      "fetched_at": "2026-11-30 21:00:24 CST",
       "depth": 0
     },
     {
@@ -472,7 +527,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:50 CST",
+      "fetched_at": "2026-11-30 21:00:25 CST",
       "depth": 0
     },
     {
@@ -483,7 +538,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:50 CST",
+      "fetched_at": "2026-11-30 21:00:25 CST",
       "depth": 0
     },
     {
@@ -494,7 +549,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:51 CST",
+      "fetched_at": "2026-11-30 21:00:27 CST",
       "depth": 0
     },
     {
@@ -505,7 +560,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:51 CST",
+      "fetched_at": "2026-11-30 21:00:29 CST",
       "depth": 0
     },
     {
@@ -516,7 +571,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:51 CST",
+      "fetched_at": "2026-11-30 21:00:31 CST",
       "depth": 0
     },
     {
@@ -527,7 +582,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:51 CST",
+      "fetched_at": "2026-11-30 21:00:32 CST",
       "depth": 0
     },
     {
@@ -538,7 +593,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:31:51 CST",
+      "fetched_at": "2026-11-30 21:00:35 CST",
       "depth": 0
     },
     {
@@ -549,7 +604,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "TooManyRedirects: Exceeded 30 redirects.",
-      "fetched_at": "2026-11-30 00:31:59 CST",
+      "fetched_at": "2026-11-30 21:00:37 CST",
       "depth": 0
     },
     {
@@ -560,7 +615,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:06 CST",
+      "fetched_at": "2026-11-30 21:00:44 CST",
       "depth": 0
     },
     {
@@ -571,7 +626,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:00:51 CST",
       "depth": 0
     },
     {
@@ -582,7 +637,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:00:53 CST",
       "depth": 0
     },
     {
@@ -593,7 +648,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:00:57 CST",
       "depth": 0
     },
     {
@@ -604,7 +659,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:00:58 CST",
       "depth": 0
     },
     {
@@ -615,7 +670,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:01:02 CST",
       "depth": 0
     },
     {
@@ -626,7 +681,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:01:05 CST",
       "depth": 0
     },
     {
@@ -637,7 +692,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:07 CST",
+      "fetched_at": "2026-11-30 21:01:06 CST",
       "depth": 0
     },
     {
@@ -648,7 +703,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:08 CST",
+      "fetched_at": "2026-11-30 21:01:08 CST",
       "depth": 0
     },
     {
@@ -659,7 +714,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:08 CST",
+      "fetched_at": "2026-11-30 21:01:09 CST",
       "depth": 0
     },
     {
@@ -670,7 +725,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:08 CST",
+      "fetched_at": "2026-11-30 21:01:10 CST",
       "depth": 0
     },
     {
@@ -681,7 +736,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:10 CST",
+      "fetched_at": "2026-11-30 21:01:10 CST",
       "depth": 0
     },
     {
@@ -692,7 +747,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:11 CST",
+      "fetched_at": "2026-11-30 21:01:11 CST",
       "depth": 0
     },
     {
@@ -703,7 +758,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:12 CST",
+      "fetched_at": "2026-11-30 21:01:11 CST",
       "depth": 0
     },
     {
@@ -712,9 +767,9 @@
       "url": "http://tjf1100.serv00.net",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:14 CST",
+      "fetch_ok": false,
+      "fetch_status": "404",
+      "fetched_at": "2026-11-30 21:01:15 CST",
       "depth": 0
     },
     {
@@ -724,8 +779,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:14 CST",
+      "fetch_status": "直连成功",
+      "fetched_at": "2026-11-30 21:01:37 CST",
       "depth": 0
     },
     {
@@ -736,7 +791,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:14 CST",
+      "fetched_at": "2026-11-30 21:01:39 CST",
       "depth": 0
     },
     {
@@ -747,7 +802,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-11-30 00:32:15 CST",
+      "fetched_at": "2026-11-30 21:01:39 CST",
       "depth": 0
     },
     {
@@ -756,9 +811,9 @@
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:19 CST",
+      "fetch_ok": false,
+      "fetch_status": "TooManyRedirects: Exceeded 30 redirects.",
+      "fetched_at": "2026-11-30 21:01:46 CST",
       "depth": 0
     },
     {
@@ -769,7 +824,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "503",
-      "fetched_at": "2026-11-30 00:32:19 CST",
+      "fetched_at": "2026-11-30 21:01:50 CST",
       "depth": 0
     },
     {
@@ -780,7 +835,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:19 CST",
+      "fetched_at": "2026-11-30 21:01:50 CST",
       "depth": 0
     },
     {
@@ -791,7 +846,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:20 CST",
+      "fetched_at": "2026-11-30 21:01:51 CST",
       "depth": 0
     },
     {
@@ -800,9 +855,9 @@
       "url": "http://www.英格里希嗷呜.top/tv",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:23 CST",
+      "fetch_ok": false,
+      "fetch_status": "409",
+      "fetched_at": "2026-11-30 21:01:52 CST",
       "depth": 0
     },
     {
@@ -813,7 +868,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:23 CST",
+      "fetched_at": "2026-11-30 21:01:55 CST",
       "depth": 0
     },
     {
@@ -822,9 +877,9 @@
       "url": "http://肥猫.net/",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:26 CST",
+      "fetch_ok": false,
+      "fetch_status": "522",
+      "fetched_at": "2026-11-30 21:02:01 CST",
       "depth": 0
     },
     {
@@ -835,7 +890,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:28 CST",
+      "fetched_at": "2026-11-30 21:02:10 CST",
       "depth": 0
     },
     {
@@ -845,8 +900,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-11-30 00:32:28 CST",
+      "fetch_status": "ProxyError: HTTPSConnectionPool(host='id",
+      "fetched_at": "2026-11-30 21:02:12 CST",
       "depth": 0
     },
     {
@@ -857,7 +912,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-11-30 00:32:29 CST",
+      "fetched_at": "2026-11-30 21:02:13 CST",
       "depth": 0
     },
     {
@@ -868,7 +923,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-11-30 00:32:29 CST",
+      "fetched_at": "2026-11-30 21:02:16 CST",
       "depth": 0
     },
     {
@@ -879,7 +934,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-11-30 00:32:30 CST",
+      "fetched_at": "2026-11-30 21:02:18 CST",
       "depth": 0
     },
     {
@@ -889,8 +944,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-11-30 00:32:31 CST",
+      "fetch_status": "ProxyError: HTTPSConnectionPool(host='xn",
+      "fetched_at": "2026-11-30 21:02:21 CST",
       "depth": 0
     },
     {
@@ -901,7 +956,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:36 CST",
+      "fetched_at": "2026-11-30 21:02:24 CST",
       "depth": 0
     },
     {
@@ -912,7 +967,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:37 CST",
+      "fetched_at": "2026-11-30 21:02:25 CST",
       "depth": 0
     },
     {
@@ -923,7 +978,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:38 CST",
+      "fetched_at": "2026-11-30 21:02:25 CST",
       "depth": 0
     },
     {
@@ -934,7 +989,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-11-30 00:32:39 CST",
+      "fetched_at": "2026-11-30 21:02:26 CST",
       "depth": 0
     },
     {
@@ -945,7 +1000,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "401",
-      "fetched_at": "2026-11-30 00:32:40 CST",
+      "fetched_at": "2026-11-30 21:02:26 CST",
       "depth": 0
     },
     {
@@ -955,8 +1010,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-11-30 00:32:41 CST",
+      "fetch_status": "502",
+      "fetched_at": "2026-11-30 21:02:27 CST",
       "depth": 0
     },
     {
@@ -967,7 +1022,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "401",
-      "fetched_at": "2026-11-30 00:32:41 CST",
+      "fetched_at": "2026-11-30 21:02:27 CST",
       "depth": 0
     },
     {
@@ -978,7 +1033,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:42 CST",
+      "fetched_at": "2026-11-30 21:02:39 CST",
       "depth": 0
     },
     {
@@ -988,8 +1043,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-11-30 00:32:44 CST",
+      "fetch_status": "ProxyError: HTTPSConnectionPool(host='ym",
+      "fetched_at": "2026-11-30 21:02:39 CST",
       "depth": 0
     },
     {
@@ -1000,7 +1055,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:44 CST",
+      "fetched_at": "2026-11-30 21:02:44 CST",
       "depth": 0
     },
     {
@@ -1010,8 +1065,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-11-30 00:32:45 CST",
+      "fetch_status": "502",
+      "fetched_at": "2026-11-30 21:02:44 CST",
       "depth": 0
     },
     {
@@ -1021,8 +1076,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "403",
-      "fetched_at": "2026-11-30 00:32:46 CST",
+      "fetch_status": "SSLError: HTTPSConnectionPool(host='tv.n",
+      "fetched_at": "2026-11-30 21:02:44 CST",
       "depth": 0
     },
     {
@@ -1032,8 +1087,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": false,
-      "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-11-30 00:32:47 CST",
+      "fetch_status": "502",
+      "fetched_at": "2026-11-30 21:02:45 CST",
       "depth": 0
     },
     {
@@ -1044,7 +1099,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:47 CST",
+      "fetched_at": "2026-11-30 21:02:46 CST",
       "depth": 0
     },
     {
@@ -1055,7 +1110,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:49 CST",
+      "fetched_at": "2026-11-30 21:02:47 CST",
       "depth": 0
     },
     {
@@ -1066,7 +1121,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:49 CST",
+      "fetched_at": "2026-11-30 21:02:56 CST",
       "depth": 0
     },
     {
@@ -1077,7 +1132,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-11-30 00:32:50 CST",
+      "fetched_at": "2026-11-30 21:02:57 CST",
       "depth": 0
     },
     {
@@ -1088,7 +1143,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-11-30 00:32:51 CST",
+      "fetched_at": "2026-11-30 21:02:58 CST",
       "depth": 0
     }
   ],
@@ -1672,12 +1727,11 @@
     },
     {
       "id": "eaf3c533d2",
-      "name": "唐门-tvbox(puny)",
+      "name": "🚀王二小线路",
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-      "from": "用户提供",
+      "from": "小龙多仓",
       "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
+      "note": ""
     },
     {
       "id": "91fcf30501",
@@ -2139,72 +2193,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "cc060199c4",
-      "name": "唐门-ai(王二小)",
-      "url": "http://ai.xn--4kq62z5rby2qupq9ub.top",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "b7e5a727a4",
-      "name": "唐门-new(王二小)",
-      "url": "http://new.王二小放牛娃.top",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "2350be48fe",
-      "name": "唐门-new(123)",
-      "url": "http://new.999888123.xyz",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "656012f641",
-      "name": "唐门-new(987)",
-      "url": "http://new.999888987.xyz",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "15ad925aca",
       "name": "唐门-newwex(vip)",
       "url": "https://9280.kstore.vip/newwex.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "eff74cc50d",
-      "name": "唐门-tvbox(王二小)",
-      "url": "http://tvbox.王二小放牛娃.top",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "b2998a0c10",
-      "name": "唐门-tv(987)",
-      "url": "http://tv.999888987.xyz",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "ae3cdbbae7",
-      "name": "唐门-tv(123)",
-      "url": "http://tv.999888123.xyz",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2238,6 +2229,66 @@
       "note": "完整配置(含sites)"
     },
     {
+      "id": "67626e21fb",
+      "name": "影视仓官方(one)",
+      "url": "https://700sjro44343.vicp.fun/240731/one/",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "915893230a",
+      "name": "影视仓.com",
+      "url": "http://www.影视仓.com",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "ab94fb8a93",
+      "name": "影视仓.net",
+      "url": "http://www.影视仓.net",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "67a72f92d1",
+      "name": "OK影视.com",
+      "url": "http://www.ok影视.com",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "4d7aa9050c",
+      "name": "🧡讴歌本地🧡",
+      "url": "clan://localhost/itvba/tvbox/ouge/111.json",
+      "from": "影视仓多仓(duo)",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "4712d46816",
+      "name": "🧡肥猫本地🧡",
+      "url": "clan://localhost/itvba/tvbox/feimao/facat.json",
+      "from": "影视仓多仓(duo)",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "6632703d20",
+      "name": "🧡小米本地🧡",
+      "url": "clan://localhost/itvba/tvbox/xiaomi/xiaomi.json",
+      "from": "影视仓多仓(duo)",
+      "adult": false,
+      "note": ""
+    },
+    {
       "id": "b4fab83b70",
       "name": "[聚盒] 幸福年年",
       "url": "http://150.158.52.248/tgyg/bbm.json",
@@ -2265,6 +2316,15 @@
       "note": "完整配置(含sites)"
     },
     {
+      "id": "6b06e24b45",
+      "name": "[聚盒] 短剧频道",
+      "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
       "id": "82ff6df0a2",
       "name": "[聚盒] 机缘巧盒凯弟1",
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
@@ -2283,9 +2343,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "2dac32b850",
-      "name": "[聚盒] 夏夏影视",
-      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "id": "2e273f12b1",
+      "name": "[聚盒] 嗷呜2线",
+      "url": "https://9763.kstore.vip/aowu.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2490,15 +2550,6 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "fa20cb63a3",
-      "name": "[聚盒] 传说线路",
-      "url": "http://tjf1100.serv00.net",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "b141bada29",
       "name": "[聚盒] 雷蒙影视",
       "url": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
@@ -2511,15 +2562,6 @@
       "id": "eafae7b9cf",
       "name": "[聚盒] 月光宝盒1",
       "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "ca8b141848",
-      "name": "[聚盒] 小虎斑",
-      "url": "http://hb.小虎斑.site:25252/仅供测试",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2544,27 +2586,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "05e8ce499f",
-      "name": "[聚盒] 英格里希嗷呜",
-      "url": "http://www.英格里希嗷呜.top/tv",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "7d96a5acda",
       "name": "[聚盒] X4菠菜园少儿",
       "url": "https://0.wudaozhe.net/5/tv少儿.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "82cf10225f",
-      "name": "[聚盒] 肥猫.net",
-      "url": "http://肥猫.net/",
       "from": "用户提供",
       "adult": false,
       "kind": "single",

@@ -19,5 +19,11 @@
   {"id": "tang_wex_vip",     "name": "唐门-wex(vip)",       "url": "https://9280.kstore.vip/wex.json",                      "kind": "single"},
 
   {"id": "api180189",  "name": "180189单仓(备用)",      "url": "https://5.180189.com/api.php?act=config",                "kind": "single"},
-  {"id": "c124",       "name": "124.71.19.220单仓(备用)", "url": "http://124.71.19.220/c/1",                            "kind": "single"}
+  {"id": "c124",       "name": "124.71.19.220单仓(备用)", "url": "http://124.71.19.220/c/1",                            "kind": "single"},
+
+  {"id": "ysc_one",   "name": "影视仓官方(one)",        "url": "https://700sjro44343.vicp.fun/240731/one/",            "kind": "single"},
+  {"id": "ysc_com",   "name": "影视仓.com",            "url": "http://www.影视仓.com",                               "kind": "single"},
+  {"id": "ysc_net",   "name": "影视仓.net",            "url": "http://www.影视仓.net",                               "kind": "single"},
+  {"id": "okys_com",  "name": "OK影视.com",           "url": "http://www.ok影视.com",                              "kind": "single"},
+  {"id": "ysc_duo",   "name": "影视仓多仓(duo)",       "url": "https://700sjro44343.vicp.fun/vip/vip/duo.txt",        "kind": "list"}
 ]
