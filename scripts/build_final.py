@@ -38,8 +38,11 @@ def site_count(r):
 
 
 def sort_key(r):
-    """纯延迟排序: 延迟小者优先, 同延迟按名称。不再考虑源内站点数。"""
-    return (r['latency'], r['name'])
+    """
+    排序: 无前置广告的源优先, 组内纯延迟从快到慢。
+    带广告落地页的源即便延迟低也整体后置, 不占用前排。
+    """
+    return (1 if r.get('ad_gate') else 0, r['latency'], r['name'])
 
 
 def main():
@@ -48,12 +51,13 @@ def main():
     ok = [r for r in results if r['tv_ok']]
     dead = [r for r in results if not r['tv_ok']]
     adult = [r for r in ok if r.get('adult')]
+    ad_gated = [r for r in ok if r.get('ad_gate')]
 
     # 失败回退(需求4): 若可用源为空或较上次骤降>50%, 保留上次成功的点播订阅
     SUB_OUTPUTS = ['subscriptions/tvbox.json', 'subscriptions/tvbox_fast.json',
                    'subscriptions/tvbox.txt', 'subscriptions/by_source.json',
                    'sources/dead.json', 'sources/rewritten.json', 'sources/adult.json',
-                   'data/tv_result.json']
+                   'sources/ad_gated.json', 'data/tv_result.json']
     prev_ok = os.path.join(DATA, 'last_good', 'data__tv_result.json')
     if len(ok) == 0:
         restored = restore_last_good(SUB_OUTPUTS)
@@ -76,9 +80,9 @@ def main():
     normal = list(ok)
     rewritten = [r for r in ok if r['rewrite']]
 
-    # 纯延迟排序: 从快到慢, 不考虑源内站点数
+    # 无广告源优先 + 组内纯延迟排序; 快速精选排除带前置广告的源
     normal.sort(key=sort_key)
-    fast = [r for r in normal if r['latency'] < 1.5]
+    fast = [r for r in normal if r['latency'] < 1.5 and not r.get('ad_gate')]
 
     # 全局编号(从快到慢 1,2,3...), 名称前加 "01. " 形式。
     # 固定宽度补零, 使部分客户端按字符串排序时编号也不会乱。
@@ -132,6 +136,15 @@ def main():
               open(os.path.join(SRC, 'adult.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=2)
 
+    # 前置广告源: 保留在主订阅但整体后置, 单独列清单便于核查
+    json.dump({'note': '这些源启用前会先显示广告落地页, 已降至订阅末尾且不进入快速精选, 仅作备用',
+               'count': len(ad_gated),
+               'urls': [dict(entry(r), group=r.get('from', '其他'),
+                             ad_marker=r.get('ad_marker', ''), latency=r['latency'])
+                        for r in ad_gated]},
+              open(os.path.join(SRC, 'ad_gated.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=2)
+
     # 清单
     lines = [f'# 源资产清单', '',
              f'- 生成时间: {now_cn()}',
@@ -141,12 +154,15 @@ def main():
              f'| ⚡ 精选快速源(<1.5s) | {len(fast)} | `subscriptions/tvbox_fast.json` |',
              f'| 🔧 改写救活 | {len(rewritten)} | `sources/rewritten.json` |',
              f'| ❌ 失效单列 | {len(dead)} | `sources/dead.json` |',
-             f'| 🐘 大象分组(已纳入主订阅) | {len(adult)} | `sources/adult.json` |', '',
+             f'| 🐘 大象分组(已纳入主订阅) | {len(adult)} | `sources/adult.json` |',
+             f'| ⚠️ 前置广告降权(已后置) | {len(ad_gated)} | `sources/ad_gated.json` |', '',
              '## 编号与排序规则', '',
-             '> 主订阅名称前的编号即排名：**单纯按延迟从快到慢**排序，不再参考源内站点数。', '',
-             '| 编号 | 源名 | 延迟 |', '|---|---|---|']
+             '> 主订阅名称前的编号即排名：**无前置广告的源优先，组内单纯按延迟从快到慢**；',
+             '> 检测到广告落地页的源即便延迟低也整体后置，且不进入 `tvbox_fast.json`。', '',
+             '| 编号 | 源名 | 延迟 | 备注 |', '|---|---|---|---|']
     for r in normal:
-        lines.append(f'| {numbered(r)} | {r["name"]} | {r["latency"]}s |')
+        note = f'⚠️ 前置广告({r.get("ad_marker", "")})' if r.get('ad_gate') else ''
+        lines.append(f'| {numbered(r)} | {r["name"]} | {r["latency"]}s | {note} |')
     lines += ['', '## 改写救活的源(原始 → 电视友好地址)', '']
     for r in rewritten:
         lines.append(f'- **{r["name"][:16]}** ({r["rewrite"]})')
@@ -166,7 +182,7 @@ def main():
                  f'> 最近一次检测：{d["tested_at"]}（{d["network"]}）\n'
                  f'> 汇总：收录 **{d["total"]}** 个源 ｜ 电视可用 **{len(ok)}** 个 ｜ '
                  f'主订阅 **{len(normal)}** 个 ｜ 改写救活 **{len(rewritten)}** 个 ｜ '
-                 f'失效隔离 **{len(dead)}** 个\n'
+                 f'失效隔离 **{len(dead)}** 个 ｜ 前置广告降权 **{len(ad_gated)}** 个\n'
                  '<!-- STATUS:END -->')
         txt = re.sub(r'<!-- STATUS:START -->.*?<!-- STATUS:END -->', block, txt, flags=re.S)
         open(rp, 'w', encoding='utf-8').write(txt)
@@ -175,7 +191,7 @@ def main():
     saved = save_last_good(SUB_OUTPUTS)
     print(f'构建完成 @ {now_cn()}')
     print(f'  主订阅可用: {len(normal)}  快速精选: {len(fast)}')
-    print(f'  改写救活: {len(rewritten)}  失效单列: {len(dead)}  成人隔离: {len(adult)}')
+    print(f'  改写救活: {len(rewritten)}  失效单列: {len(dead)}  成人隔离: {len(adult)}  广告降权: {len(ad_gated)}')
     print(f'  已快照 {len(saved)} 个文件到 data/last_good/')
 
 if __name__ == '__main__':

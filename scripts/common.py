@@ -157,6 +157,37 @@ def deep_validate_config(text, expect='config'):
 
 
 # ===========================================================================
+# 前置广告落地页检测
+# ===========================================================================
+# 部分配置站在浏览器/WebView UA 下返回带广告的 HTML 分发页，只有电视内核 UA
+# (okhttp) 才给出真正的订阅 JSON。用户启用时会先看到广告页，故需识别并降权。
+_AD_MARKERS = (
+    'adsbygoogle', 'googlesyndication', 'pagead2', 'google_ad', 'adsense',
+    'doubleclick.net', 'adservice.google', 'adslot', 'ad-container',
+    'banner-ad', '广告位', '广告推广', '赞助商',
+)
+
+
+def detect_ad_gate(body, html_only=True):
+    """
+    判断响应体是否为「带广告的前置落地页」。
+    html_only=True 时仅对 HTML 判断，避免误伤正常 JSON 配置。
+    返回 (bool, 命中原因)；未命中返回 (False, '')。
+    """
+    if not body:
+        return False, ''
+    head = body[:20000].lower()
+    if html_only:
+        stripped = body.lstrip('\ufeff \t\r\n')[:200].lower()
+        if not (stripped.startswith('<') or '<html' in head[:2000]):
+            return False, ''
+    for marker in _AD_MARKERS:
+        if marker in head:
+            return True, marker
+    return False, ''
+
+
+# ===========================================================================
 # 失败回退：保留上一次成功内容，原子写入
 # ===========================================================================
 def atomic_write(path, content, mode='w'):

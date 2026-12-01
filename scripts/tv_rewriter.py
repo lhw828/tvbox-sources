@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 CURL = 'curl'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import deep_validate_config, safety_valve
+from common import deep_validate_config, safety_valve, detect_ad_gate
 
 def now_cn():
     return datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M:%S CST')
@@ -147,13 +147,15 @@ def curl_check(url, timeout=12):
     try:
         code, t, size, final, body = _curl_fetch(
             url, tmp.name, timeout, 'Mozilla/5.0 (Linux; Android 10)')
-        # 部分影视仓配置站对浏览器 UA 返回 HTML 落地页, 仅 okhttp(电视内核) UA 返回真 JSON。
-        # 仅在拿到 HTML 落地页时换 UA 重测, 不影响其余正常源。
+        # 部分影视仓配置站对浏览器 UA 返回带广告的 HTML 落地页, 仅 okhttp(电视内核) UA 返回真 JSON。
+        # 必须在换 UA 覆盖 body 前完成广告检测, 否则广告特征丢失。
+        ad_gate, ad_marker = detect_ad_gate(body)
         # 注意: 落地页可能带 UTF-8 BOM(\ufeff), lstrip() 默认不去掉它, 需显式剥离后再判断。
         stripped = body.lstrip('\ufeff \t\r\n')
         if code == 200 and stripped[:1] == '<' and '<html' in body[:1000].lower():
             code, t, size, final, body = _curl_fetch(url, tmp.name, timeout, 'okhttp/3.12.0')
-        result = {'ok': False, 'code': 0, 'latency': 99, 'size': 0}
+        result = {'ok': False, 'code': 0, 'latency': 99, 'size': 0,
+                  'ad_gate': ad_gate, 'ad_marker': ad_marker}
         if code or size:
             # 思路4-深度验活: 200 且非空后, 按内容结构校验(非仅 HTTP 200)
             ok = code == 200 and size > 50
@@ -165,7 +167,8 @@ def curl_check(url, timeout=12):
                 except Exception:
                     pass
             result = {'ok': ok, 'code': code, 'latency': round(t, 2),
-                      'size': size, 'final': final, 'detail': detail}
+                      'size': size, 'final': final, 'detail': detail,
+                      'ad_gate': ad_gate, 'ad_marker': ad_marker}
         return result
     except Exception as e:
         return {'ok': False, 'code': 0, 'latency': 99, 'size': 0, 'err': str(e)[:60]}
@@ -184,6 +187,9 @@ def check_one(src):
         'adult': src.get('adult', False), 'from': src.get('from', ''),
         'orig_check': orig, 'tv_check': new,
         'tv_ok': new['ok'], 'latency': new['latency'], 'size': new['size'],
+        # 前置广告落地页(浏览器/WebView UA 命中广告页, TV UA 才拿到真配置) → 排序降权
+        'ad_gate': bool(orig.get('ad_gate') or new.get('ad_gate')),
+        'ad_marker': orig.get('ad_marker') or new.get('ad_marker') or '',
     }
 
 def main():
