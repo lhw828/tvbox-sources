@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-03 17:29:35 CST",
+  "built_at": "2026-12-05 00:29:15 CST",
   "total_channels": 912,
-  "verified_channels": 119,
+  "verified_channels": 134,
   "channels": {
     "浙江卫视": {
       "name": "浙江卫视",
@@ -14,7 +14,7 @@
           "raw_group": "综合",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 0.65,
           "code": 200
         },
         {
@@ -24,7 +24,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 0.65,
           "code": 200
         },
         {
@@ -34,7 +34,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 0.65,
           "code": 200
         },
         {
@@ -44,7 +44,7 @@
           "raw_group": "卫视",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 2.4,
           "code": 200
         },
         {
@@ -114,7 +114,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.46,
+          "latency": 0.5,
           "code": 404
         }
       ]
@@ -123,6 +123,16 @@
       "name": "CCTV13新闻频道",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-13 新闻",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.16,
+          "code": 200
+        },
         {
           "url": "rtmp://live-play.cctvnews.cctv.com/cctv/merge_cctv13",
           "src": "老刘备",
@@ -190,7 +200,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -209,6 +219,16 @@
       "name": "CCTV1",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-1 综合",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.04,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/f1e3bc8a344e49dab603272c8fd2641e",
           "src": "老刘备",
@@ -276,7 +296,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.5,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -336,6 +356,16 @@
           "code": 0
         },
         {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-2 财经",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0
+        },
+        {
           "url": "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001332/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
           "src": "老刘备",
           "raw_name": "CCTV-2 财经",
@@ -362,7 +392,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.54,
+          "latency": 0.49,
           "code": 404
         }
       ]
@@ -371,6 +401,16 @@
       "name": "CCTV3",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-3 综艺",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.63,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/784f6703531044be9cee14b793948d30",
           "src": "老刘备",
@@ -428,7 +468,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.53,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -438,7 +478,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -447,6 +487,36 @@
       "name": "CCTV4",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-4 中文国际（亚）",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.77,
+          "code": 200
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctveurope_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-4 中文国际（欧）",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.82,
+          "code": 200
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvamerica_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-4 中文国际（美）",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.84,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/50c3e18e04bf478db59251455cf3d309",
           "src": "老刘备",
@@ -524,7 +594,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.47,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -543,6 +613,16 @@
       "name": "CCTV5",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-5 体育",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.55,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/7d00bdeddb6c422796e62ae9e8b9398d",
           "src": "老刘备",
@@ -614,6 +694,16 @@
           "code": 0
         },
         {
+          "url": "https://ldcctvwbcdtxy.liveplay.myqcloud.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-5+ 体育赛事",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": false,
+          "latency": 2.72,
+          "code": 403
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb22]/ott.mobaibox.com/PLTV/4/224/3221228502/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-5 体育",
@@ -660,7 +750,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.53,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -670,7 +760,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.48,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -680,7 +770,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.05,
           "code": 0
         }
       ]
@@ -689,6 +779,16 @@
       "name": "CCTV6",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-6 电影",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.54,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/3ec70c48b2024e4f9210169aec2914c7",
           "src": "老刘备",
@@ -726,7 +826,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.72,
+          "latency": 0.36,
           "code": 403
         },
         {
@@ -756,7 +856,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.48,
+          "latency": 0.5,
           "code": 404
         }
       ]
@@ -765,6 +865,16 @@
       "name": "CCTV7",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-7 国防军事",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.8,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/e70ef03e57794075962ec3960df5b167",
           "src": "老刘备",
@@ -822,7 +932,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.52,
+          "latency": 0.48,
           "code": 404
         }
       ]
@@ -831,6 +941,16 @@
       "name": "CCTV8",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-8 电视剧",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.83,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/7c422f17b94c47928316bba288c64a25",
           "src": "老刘备",
@@ -908,7 +1028,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.5,
+          "latency": 0.51,
           "code": 404
         },
         {
@@ -918,7 +1038,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -927,6 +1047,16 @@
       "name": "CCTV9",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvjilu_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-9 纪录",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.88,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/1d25488429514e78ab4d100819bece3e",
           "src": "老刘备",
@@ -984,7 +1114,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.51,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -994,7 +1124,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.04,
           "code": 0
         }
       ]
@@ -1003,6 +1133,16 @@
       "name": "CCTV10",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-10 科教",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.91,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/db6e0eae415d4d3c80389e51f8aac382",
           "src": "老刘备",
@@ -1060,7 +1200,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1070,7 +1210,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.02,
           "code": 0
         }
       ]
@@ -1110,6 +1250,16 @@
           "code": 0
         },
         {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-11 戏曲",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb23]:80/ott.mobaibox.com/PLTV/4/224/3221228289/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-11 戏曲",
@@ -1136,7 +1286,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.51,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1155,6 +1305,16 @@
       "name": "CCTV12",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-12 社会与法",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.98,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/70a7e5f93ab14d978706c237fe142277",
           "src": "老刘备",
@@ -1212,7 +1372,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.46,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1231,6 +1391,16 @@
       "name": "CCTV14",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvchild_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-14 少儿",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.85,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/5ce5a7ff03b541cc8ef405312b4fec09",
           "src": "老刘备",
@@ -1288,7 +1458,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.47,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1307,6 +1477,16 @@
       "name": "CCTV15",
       "group": "央视",
       "lines": [
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-15 音乐",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.0,
+          "code": 200
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/8914df6967f546eb8cf20ea35946ad8d",
           "src": "老刘备",
@@ -1364,7 +1544,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.48,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1374,7 +1554,7 @@
           "raw_group": "央视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -1450,7 +1630,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.46,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1460,7 +1640,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -1526,7 +1706,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.5,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1536,7 +1716,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -1592,7 +1772,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.55,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -1602,7 +1782,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.02,
           "code": 0
         }
       ]
@@ -1658,7 +1838,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.56,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1668,7 +1848,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -1724,7 +1904,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1734,7 +1914,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -1810,7 +1990,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1820,7 +2000,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.05,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -1896,7 +2076,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.52,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -1906,7 +2086,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -1962,7 +2142,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.51,
           "code": 404
         },
         {
@@ -1972,7 +2152,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -2018,7 +2198,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.13,
+          "latency": 0.26,
           "code": 0
         },
         {
@@ -2114,7 +2294,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.46,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -2200,7 +2380,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.01,
+          "latency": 0.02,
           "code": 0
         }
       ]
@@ -2286,7 +2466,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.47,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -2296,7 +2476,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -2382,7 +2562,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.02,
           "code": 0
         }
       ]
@@ -2448,7 +2628,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.55,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -2504,7 +2684,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.53,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -2514,7 +2694,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.43,
           "code": 0
         }
       ]
@@ -2580,7 +2760,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.5,
+          "latency": 0.49,
           "code": 404
         }
       ]
@@ -2616,7 +2796,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.54,
+          "latency": 0.49,
           "code": 404
         },
         {
@@ -2626,7 +2806,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.17,
           "code": 0
         }
       ]
@@ -4882,7 +5062,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.26,
           "code": 200
         },
         {
@@ -5276,7 +5456,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.31,
           "code": 200
         },
         {
@@ -6414,6 +6594,16 @@
       "group": "4K8K",
       "lines": [
         {
+          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-16 奥林匹克",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.62,
+          "code": 200
+        },
+        {
           "url": "http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/cctv16hd4k/15000000/mnf.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV16-4K",
@@ -6470,7 +6660,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.48,
+          "latency": 0.51,
           "code": 404
         }
       ]
@@ -7920,8 +8110,8 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
-          "code": 0
+          "latency": 2.11,
+          "code": 403
         }
       ]
     },
@@ -7936,7 +8126,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.45,
+          "latency": 0.65,
           "code": 200
         },
         {
@@ -7946,7 +8136,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.64,
+          "latency": 0.86,
           "code": 200
         }
       ]
@@ -7962,7 +8152,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.43,
+          "latency": 0.5,
           "code": 200
         },
         {
@@ -7972,7 +8162,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.86,
           "code": 200
         }
       ]
@@ -7988,7 +8178,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.5,
+          "latency": 0.59,
           "code": 200
         }
       ]
@@ -8004,7 +8194,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.55,
           "code": 200
         },
         {
@@ -8014,7 +8204,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.65,
+          "latency": 0.92,
           "code": 200
         }
       ]
@@ -8030,7 +8220,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.46,
+          "latency": 0.57,
           "code": 200
         }
       ]
@@ -8072,7 +8262,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.8,
           "code": 200
         }
       ]
@@ -8088,7 +8278,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.43,
           "code": 200
         },
         {
@@ -8098,7 +8288,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.66,
+          "latency": 0.64,
           "code": 200
         }
       ]
@@ -8114,7 +8304,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.63,
           "code": 200
         }
       ]
@@ -8130,7 +8320,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.05,
+          "latency": 0.6,
           "code": 200
         }
       ]
@@ -8146,7 +8336,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.46,
+          "latency": 1.61,
           "code": 200
         }
       ]
@@ -8162,7 +8352,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.74,
+          "latency": 2.94,
           "code": 200
         }
       ]
@@ -8178,7 +8368,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.05,
+          "latency": 2.83,
           "code": 200
         }
       ]
@@ -8194,7 +8384,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 1.29,
           "code": 200
         }
       ]
@@ -8210,7 +8400,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": false,
-          "latency": 0.13,
+          "latency": 0.06,
           "code": 0
         },
         {
@@ -8220,7 +8410,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": false,
-          "latency": 0.8,
+          "latency": 0.53,
           "code": 0
         }
       ]
@@ -8236,7 +8426,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.47,
+          "latency": 2.31,
           "code": 200
         }
       ]
@@ -8252,7 +8442,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.41,
+          "latency": 3.01,
           "code": 200
         }
       ]
@@ -8268,7 +8458,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.38,
+          "latency": 1.17,
           "code": 200
         }
       ]
@@ -8284,7 +8474,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 2.22,
           "code": 200
         }
       ]
@@ -8300,7 +8490,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 1.93,
           "code": 200
         },
         {
@@ -8310,7 +8500,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": false,
-          "latency": 0.13,
+          "latency": 0.06,
           "code": 0
         }
       ]
@@ -8326,7 +8516,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.01,
+          "latency": 1.12,
           "code": 200
         }
       ]
@@ -8342,7 +8532,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 1.17,
           "code": 200
         }
       ]
@@ -8358,7 +8548,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 1.19,
           "code": 200
         }
       ]
@@ -8374,7 +8564,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.43,
+          "latency": 1.15,
           "code": 200
         }
       ]
@@ -8422,7 +8612,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 1.05,
           "code": 200
         }
       ]
@@ -8532,7 +8722,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.49,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -8598,7 +8788,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.49,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -8608,7 +8798,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -9444,7 +9634,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 1.07,
+          "latency": 1.14,
           "code": 403
         },
         {
@@ -9464,7 +9654,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -9490,7 +9680,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 1.31,
+          "latency": 3.53,
           "code": 403
         },
         {
@@ -9568,7 +9758,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.51,
+          "latency": 0.26,
           "code": 0
         },
         {
@@ -9780,7 +9970,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -9936,6 +10126,16 @@
       "group": "央视",
       "lines": [
         {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-17 农业农村",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.12,
+          "code": 200
+        },
+        {
           "url": "http://39.134.66.66/PLTV/88888888/224/3221225708/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV17",
@@ -9982,7 +10182,7 @@
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.57,
+          "latency": 0.5,
           "code": 404
         }
       ]
@@ -10024,7 +10224,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.3,
+          "latency": 0.39,
           "code": 200
         },
         {
@@ -10568,7 +10768,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.46,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -10624,7 +10824,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.51,
           "code": 404
         },
         {
@@ -10680,7 +10880,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.51,
           "code": 404
         },
         {
@@ -10690,7 +10890,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -10746,7 +10946,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.53,
+          "latency": 0.5,
           "code": 404
         },
         {
@@ -10756,7 +10956,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.27,
           "code": 0
         }
       ]
@@ -10782,7 +10982,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.51,
+          "latency": 0.49,
           "code": 404
         }
       ]
@@ -10798,7 +10998,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 2.41,
+          "latency": 4.48,
           "code": 403
         },
         {
@@ -11460,7 +11660,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": false,
-          "latency": 0.01,
+          "latency": 0.03,
           "code": 0
         }
       ]
@@ -11476,7 +11676,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.22,
+          "latency": 0.19,
           "code": 200
         },
         {
@@ -11486,7 +11686,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.22,
+          "latency": 0.19,
           "code": 200
         }
       ]
@@ -11502,7 +11702,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": false,
-          "latency": 0.01,
+          "latency": 0.06,
           "code": 0
         }
       ]
@@ -11518,7 +11718,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.85,
+          "latency": 0.81,
           "code": 200
         }
       ]
@@ -11534,7 +11734,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.83,
+          "latency": 2.52,
           "code": 200
         },
         {
@@ -11544,7 +11744,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 1.83,
+          "latency": 2.52,
           "code": 200
         }
       ]
@@ -11560,7 +11760,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.24,
+          "latency": 2.07,
           "code": 200
         },
         {
@@ -11570,7 +11770,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 1.24,
+          "latency": 2.07,
           "code": 200
         }
       ]
@@ -11586,7 +11786,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.53,
+          "latency": 0.36,
           "code": 200
         },
         {
@@ -11932,7 +12132,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.52,
+          "latency": 1.24,
           "code": 200
         }
       ]
@@ -11948,7 +12148,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.48,
+          "latency": 0.74,
           "code": 200
         }
       ]
@@ -12108,7 +12308,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": false,
-          "latency": 0.13,
+          "latency": 0.76,
           "code": 0
         }
       ]
@@ -12124,7 +12324,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": false,
-          "latency": 0.01,
+          "latency": 0.76,
           "code": 0
         }
       ]
@@ -12140,7 +12340,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.26,
           "code": 0
         }
       ]
@@ -13196,7 +13396,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 0.13,
           "code": 200
         }
       ]
@@ -13212,7 +13412,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -13228,7 +13428,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.09,
           "code": 200
         }
       ]
@@ -13244,7 +13444,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.19,
           "code": 200
         }
       ]
@@ -13260,7 +13460,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -13334,7 +13534,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.62,
+          "latency": 1.12,
           "code": 200
         },
         {
@@ -13344,7 +13544,7 @@
           "raw_group": "4K8K频道",
           "probed": true,
           "ok": true,
-          "latency": 1.36,
+          "latency": 1.72,
           "code": 200
         }
       ]
@@ -13360,7 +13560,7 @@
           "raw_group": "4K8K频道",
           "probed": true,
           "ok": true,
-          "latency": 2.16,
+          "latency": 2.58,
           "code": 200
         }
       ]
@@ -13488,8 +13688,8 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 0.47,
-          "code": 404
+          "latency": 1.57,
+          "code": 403
         }
       ]
     },
@@ -13520,7 +13720,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 1.83,
+          "latency": 0.79,
           "code": 404
         }
       ]
@@ -13600,7 +13800,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 0.95,
+          "latency": 0.82,
           "code": 404
         }
       ]
@@ -13616,7 +13816,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 1.47,
+          "latency": 0.97,
           "code": 404
         }
       ]
@@ -13840,8 +14040,8 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
-          "code": 404
+          "latency": 1.65,
+          "code": 403
         }
       ]
     },
@@ -13904,8 +14104,8 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
-          "code": 404
+          "latency": 1.65,
+          "code": 403
         }
       ]
     },
@@ -14016,7 +14216,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": false,
-          "latency": 1.21,
+          "latency": 0.74,
           "code": 404
         }
       ]
@@ -14032,7 +14232,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": true,
-          "latency": 1.44,
+          "latency": 3.62,
           "code": 200
         }
       ]
@@ -14048,7 +14248,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": true,
-          "latency": 0.53,
+          "latency": 0.17,
           "code": 200
         }
       ]
@@ -14063,9 +14263,9 @@
           "raw_name": "春晚2026",
           "raw_group": "历年春晚",
           "probed": true,
-          "ok": true,
-          "latency": 1.16,
-          "code": 200
+          "ok": false,
+          "latency": 0.8,
+          "code": 404
         }
       ]
     },
@@ -14080,7 +14280,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.55,
+          "latency": 1.29,
           "code": 403
         }
       ]
@@ -14096,7 +14296,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.51,
+          "latency": 0.73,
           "code": 403
         }
       ]
@@ -14112,7 +14312,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
+          "latency": 0.73,
           "code": 403
         }
       ]
@@ -14128,7 +14328,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.59,
           "code": 403
         }
       ]
@@ -14144,7 +14344,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
+          "latency": 0.77,
           "code": 403
         }
       ]
@@ -14160,7 +14360,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.69,
           "code": 403
         }
       ]
@@ -14176,7 +14376,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.64,
           "code": 403
         }
       ]
@@ -14192,7 +14392,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 2.64,
           "code": 403
         }
       ]
@@ -14208,7 +14408,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.5,
           "code": 403
         }
       ]
@@ -14224,7 +14424,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 2.56,
           "code": 403
         }
       ]
@@ -14240,7 +14440,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.5,
           "code": 403
         }
       ]
@@ -14256,7 +14456,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 1.42,
+          "latency": 1.78,
           "code": 403
         }
       ]
@@ -14272,7 +14472,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.65,
           "code": 403
         }
       ]
@@ -14288,7 +14488,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.57,
           "code": 403
         }
       ]
@@ -14304,7 +14504,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.57,
           "code": 403
         }
       ]
@@ -14320,7 +14520,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 0.57,
           "code": 403
         }
       ]
@@ -14336,7 +14536,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 0.57,
           "code": 403
         }
       ]
@@ -14352,7 +14552,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.49,
           "code": 403
         }
       ]
@@ -14368,7 +14568,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 1.02,
           "code": 403
         }
       ]
@@ -14384,7 +14584,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 2.0,
           "code": 403
         }
       ]
@@ -14400,7 +14600,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.84,
           "code": 403
         }
       ]
@@ -14416,7 +14616,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 0.7,
           "code": 403
         }
       ]
@@ -14432,7 +14632,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.66,
           "code": 403
         }
       ]
@@ -14448,7 +14648,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.61,
           "code": 403
         }
       ]
@@ -14464,7 +14664,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 0.6,
           "code": 403
         }
       ]
@@ -14480,7 +14680,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.63,
           "code": 403
         }
       ]
@@ -14496,7 +14696,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.64,
           "code": 403
         }
       ]
@@ -14512,7 +14712,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.59,
           "code": 403
         }
       ]
@@ -14528,7 +14728,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.44,
           "code": 403
         }
       ]
@@ -14544,7 +14744,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.45,
           "code": 403
         }
       ]
@@ -14560,7 +14760,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
+          "latency": 0.43,
           "code": 403
         }
       ]
@@ -14576,7 +14776,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 0.56,
           "code": 403
         }
       ]
@@ -14592,7 +14792,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
+          "latency": 0.54,
           "code": 403
         }
       ]
@@ -14608,7 +14808,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.5,
           "code": 403
         }
       ]
@@ -14624,7 +14824,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.54,
           "code": 403
         }
       ]
@@ -14640,7 +14840,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.42,
+          "latency": 0.49,
           "code": 403
         }
       ]
@@ -14656,7 +14856,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 1.18,
           "code": 403
         }
       ]
@@ -14672,7 +14872,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.45,
+          "latency": 0.47,
           "code": 403
         }
       ]
@@ -14688,7 +14888,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.43,
+          "latency": 1.05,
           "code": 403
         }
       ]
@@ -14704,7 +14904,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 1.05,
           "code": 403
         }
       ]
@@ -14720,7 +14920,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 0.44,
+          "latency": 1.51,
           "code": 403
         }
       ]
@@ -14736,7 +14936,7 @@
           "raw_group": "•咪咕「移动」",
           "probed": true,
           "ok": false,
-          "latency": 1.05,
+          "latency": 3.57,
           "code": 403
         }
       ]
@@ -16048,7 +16248,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": false,
-          "latency": 0.66,
+          "latency": 0.24,
           "code": 403
         }
       ]
@@ -16064,7 +16264,7 @@
           "raw_group": "香港",
           "probed": true,
           "ok": false,
-          "latency": 1.02,
+          "latency": 0.92,
           "code": 0
         }
       ]
@@ -16080,7 +16280,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.14,
           "code": 200
         }
       ]
@@ -16096,7 +16296,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.89,
+          "latency": 0.11,
           "code": 200
         }
       ]
@@ -16112,7 +16312,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.22,
+          "latency": 0.26,
           "code": 200
         }
       ]
@@ -16128,7 +16328,7 @@
           "raw_group": "台湾",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.81,
           "code": 200
         }
       ]
@@ -16144,7 +16344,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.25,
+          "latency": 0.63,
           "code": 200
         }
       ]
@@ -16160,7 +16360,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.9,
           "code": 200
         }
       ]
@@ -16176,7 +16376,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.45,
+          "latency": 0.65,
           "code": 200
         }
       ]
@@ -16192,7 +16392,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.59,
+          "latency": 0.6,
           "code": 200
         }
       ]
@@ -16208,7 +16408,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.65,
           "code": 200
         }
       ]
@@ -16224,7 +16424,7 @@
           "raw_group": "福建",
           "probed": true,
           "ok": true,
-          "latency": 1.32,
+          "latency": 1.49,
           "code": 200
         }
       ]
@@ -16256,7 +16456,7 @@
           "raw_group": "青海",
           "probed": true,
           "ok": true,
-          "latency": 1.58,
+          "latency": 1.4,
           "code": 200
         }
       ]
@@ -16272,7 +16472,7 @@
           "raw_group": "青海",
           "probed": true,
           "ok": true,
-          "latency": 1.53,
+          "latency": 1.3,
           "code": 200
         }
       ]
@@ -16336,7 +16536,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 1.09,
+          "latency": 1.42,
           "code": 200
         }
       ]
@@ -16352,7 +16552,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 1.08,
+          "latency": 1.42,
           "code": 200
         }
       ]
@@ -16368,7 +16568,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.25,
           "code": 200
         }
       ]
@@ -16384,7 +16584,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.17,
+          "latency": 0.2,
           "code": 200
         }
       ]
@@ -16400,7 +16600,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -16416,7 +16616,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.05,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -16432,7 +16632,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.22,
           "code": 200
         }
       ]
@@ -16464,7 +16664,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.04,
+          "latency": 0.17,
           "code": 200
         }
       ]
@@ -16496,7 +16696,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.41,
+          "latency": 0.54,
           "code": 200
         }
       ]
@@ -16512,7 +16712,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.05,
+          "latency": 0.28,
           "code": 200
         }
       ]
@@ -16528,7 +16728,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.26,
+          "latency": 0.24,
           "code": 200
         }
       ]
@@ -16544,7 +16744,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.16,
+          "latency": 0.28,
           "code": 200
         }
       ]
@@ -16560,7 +16760,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.13,
+          "latency": 0.17,
           "code": 200
         }
       ]
@@ -16576,7 +16776,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.31,
+          "latency": 0.13,
           "code": 200
         }
       ]
@@ -16592,7 +16792,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.34,
+          "latency": 0.26,
           "code": 200
         }
       ]
@@ -16608,7 +16808,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.42,
           "code": 200
         }
       ]
@@ -16624,7 +16824,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.35,
           "code": 200
         }
       ]
@@ -16640,7 +16840,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.04,
+          "latency": 0.2,
           "code": 200
         }
       ]
@@ -16656,7 +16856,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 0.32,
           "code": 200
         }
       ]
@@ -16672,7 +16872,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.04,
+          "latency": 0.11,
           "code": 200
         }
       ]
@@ -16688,7 +16888,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.03,
+          "latency": 0.11,
           "code": 200
         }
       ]
@@ -16704,7 +16904,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.02,
+          "latency": 0.09,
           "code": 200
         }
       ]
@@ -16720,7 +16920,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.19,
           "code": 200
         }
       ]
@@ -16736,7 +16936,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
+          "latency": 0.01,
           "code": 0
         }
       ]
@@ -16752,7 +16952,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.3,
           "code": 200
         }
       ]
@@ -16768,7 +16968,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.03,
+          "latency": 0.29,
           "code": 200
         }
       ]
@@ -16784,7 +16984,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.06,
+          "latency": 0.34,
           "code": 200
         }
       ]
@@ -16800,7 +17000,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.24,
+          "latency": 0.15,
           "code": 200
         }
       ]
@@ -16816,7 +17016,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.13,
           "code": 200
         }
       ]
@@ -16832,7 +17032,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 1.0,
+          "latency": 1.14,
           "code": 200
         }
       ]
@@ -16848,7 +17048,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.22,
           "code": 200
         }
       ]
@@ -16864,7 +17064,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.33,
+          "latency": 0.59,
           "code": 200
         }
       ]
@@ -16880,7 +17080,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.09,
           "code": 200
         }
       ]
@@ -16896,7 +17096,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.17,
+          "latency": 0.1,
           "code": 200
         }
       ]
@@ -16912,7 +17112,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.08,
           "code": 200
         }
       ]
@@ -16928,7 +17128,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.17,
           "code": 200
         }
       ]
@@ -16944,7 +17144,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.98,
+          "latency": 0.64,
           "code": 200
         }
       ]
@@ -16960,7 +17160,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.14,
+          "latency": 0.36,
           "code": 200
         }
       ]
@@ -16976,7 +17176,7 @@
           "raw_group": "韩国",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.29,
           "code": 200
         }
       ]
@@ -17344,7 +17544,7 @@
           "raw_group": "宠物",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.89,
           "code": 200
         }
       ]
@@ -17360,7 +17560,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.2,
           "code": 200
         }
       ]
@@ -17376,7 +17576,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.21,
+          "latency": 0.24,
           "code": 200
         }
       ]
@@ -17392,7 +17592,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.21,
           "code": 200
         }
       ]
@@ -17424,7 +17624,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.29,
+          "latency": 0.35,
           "code": 200
         }
       ]
@@ -17439,9 +17639,9 @@
           "raw_name": "TV Brics",
           "raw_group": "国际",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0
+          "ok": true,
+          "latency": 1.29,
+          "code": 200
         }
       ]
     },
@@ -17456,7 +17656,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.04,
+          "latency": 0.07,
           "code": 200
         }
       ]
@@ -17472,7 +17672,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -17488,7 +17688,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.69,
           "code": 200
         }
       ]
@@ -17504,7 +17704,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.26,
           "code": 200
         }
       ]
@@ -17520,7 +17720,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.05,
+          "latency": 0.25,
           "code": 200
         }
       ]
@@ -17536,7 +17736,7 @@
           "raw_group": "少儿",
           "probed": true,
           "ok": true,
-          "latency": 0.47,
+          "latency": 0.82,
           "code": 200
         }
       ]
@@ -17552,7 +17752,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": false,
-          "latency": 0.39,
+          "latency": 0.62,
           "code": 302
         }
       ]
@@ -17568,7 +17768,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.29,
+          "latency": 0.12,
           "code": 200
         }
       ]
@@ -17584,7 +17784,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.17,
           "code": 200
         }
       ]
@@ -17600,7 +17800,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.33,
           "code": 200
         }
       ]
@@ -17616,7 +17816,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.31,
           "code": 200
         }
       ]
@@ -17632,7 +17832,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.36,
+          "latency": 0.37,
           "code": 404
         }
       ]
@@ -17648,7 +17848,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.37,
+          "latency": 0.33,
           "code": 404
         }
       ]
@@ -17664,7 +17864,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.36,
+          "latency": 0.29,
           "code": 404
         }
       ]
@@ -17680,7 +17880,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.37,
+          "latency": 0.29,
           "code": 404
         }
       ]
@@ -17696,7 +17896,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.31,
           "code": 200
         }
       ]
@@ -17712,7 +17912,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.06,
+          "latency": 0.38,
           "code": 200
         }
       ]
@@ -17728,7 +17928,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.36,
           "code": 200
         }
       ]
@@ -17744,7 +17944,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.32,
           "code": 200
         }
       ]
@@ -17808,7 +18008,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.21,
+          "latency": 0.09,
           "code": 200
         }
       ]
@@ -17856,7 +18056,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 0.16,
           "code": 404
         }
       ]
@@ -17872,7 +18072,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.16,
+          "latency": 0.17,
           "code": 404
         }
       ]
@@ -17888,7 +18088,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.4,
+          "latency": 0.12,
           "code": 404
         }
       ]
@@ -17904,7 +18104,7 @@
           "raw_group": "娱乐综艺",
           "probed": true,
           "ok": false,
-          "latency": 0.4,
+          "latency": 0.11,
           "code": 404
         }
       ]
@@ -17920,7 +18120,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": false,
-          "latency": 0.4,
+          "latency": 0.16,
           "code": 404
         }
       ]
