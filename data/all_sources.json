@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-07 00:37:50 CST",
-  "total": 243,
+  "collected_at": "2026-12-08 05:02:27 CST",
+  "total": 242,
   "seeds": [
     {
       "id": "duocang",
@@ -10,7 +10,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:35 CST",
+      "fetched_at": "2026-12-08 04:59:25 CST",
       "depth": 0
     },
     {
@@ -21,7 +21,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:36 CST",
+      "fetched_at": "2026-12-08 04:59:26 CST",
       "depth": 0
     },
     {
@@ -32,7 +32,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:37 CST",
+      "fetched_at": "2026-12-08 04:59:26 CST",
       "depth": 0
     },
     {
@@ -43,7 +43,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-12-07 00:34:37 CST",
+      "fetched_at": "2026-12-08 04:59:26 CST",
       "depth": 0
     },
     {
@@ -54,7 +54,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:38 CST",
+      "fetched_at": "2026-12-08 04:59:27 CST",
       "depth": 0
     },
     {
@@ -65,7 +65,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:28 CST",
       "depth": 0
     },
     {
@@ -76,7 +76,7 @@
       "adult": true,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:28 CST",
       "depth": 0
     },
     {
@@ -87,7 +87,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:28 CST",
       "depth": 0
     },
     {
@@ -98,7 +98,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:28 CST",
       "depth": 0
     },
     {
@@ -109,7 +109,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:29 CST",
       "depth": 0
     },
     {
@@ -120,7 +120,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:39 CST",
+      "fetched_at": "2026-12-08 04:59:29 CST",
       "depth": 0
     },
     {
@@ -131,7 +131,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:41 CST",
+      "fetched_at": "2026-12-08 04:59:31 CST",
       "depth": 0
     },
     {
@@ -142,7 +142,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:42 CST",
+      "fetched_at": "2026-12-08 04:59:32 CST",
       "depth": 0
     },
     {
@@ -153,7 +153,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:34:43 CST",
+      "fetched_at": "2026-12-08 04:59:33 CST",
       "depth": 0
     },
     {
@@ -164,7 +164,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:05 CST",
+      "fetched_at": "2026-12-08 04:59:34 CST",
       "depth": 0
     },
     {
@@ -175,7 +175,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:06 CST",
+      "fetched_at": "2026-12-08 04:59:35 CST",
       "depth": 0
     },
     {
@@ -186,7 +186,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:07 CST",
+      "fetched_at": "2026-12-08 04:59:36 CST",
       "depth": 0
     },
     {
@@ -197,7 +197,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:08 CST",
+      "fetched_at": "2026-12-08 04:59:37 CST",
       "depth": 0
     },
     {
@@ -208,7 +208,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:08 CST",
+      "fetched_at": "2026-12-08 04:59:37 CST",
       "depth": 0
     },
     {
@@ -219,7 +219,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:19 CST",
+      "fetched_at": "2026-12-08 04:59:38 CST",
       "depth": 0
     },
     {
@@ -230,7 +230,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:28 CST",
+      "fetched_at": "2026-12-08 04:59:39 CST",
       "depth": 0
     },
     {
@@ -241,7 +241,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:36 CST",
+      "fetched_at": "2026-12-08 04:59:41 CST",
       "depth": 0
     },
     {
@@ -252,7 +252,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:37 CST",
+      "fetched_at": "2026-12-08 04:59:41 CST",
       "depth": 0
     },
     {
@@ -263,7 +263,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:38 CST",
+      "fetched_at": "2026-12-08 04:59:42 CST",
       "depth": 0
     },
     {
@@ -274,7 +274,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:40 CST",
+      "fetched_at": "2026-12-08 04:59:43 CST",
       "depth": 0
     },
     {
@@ -283,9 +283,9 @@
       "url": "http://124.71.19.220/c/1",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:41 CST",
+      "fetch_ok": false,
+      "fetch_status": "ConnectTimeout: HTTPConnectionPool(host=",
+      "fetched_at": "2026-12-08 05:00:03 CST",
       "depth": 0
     },
     {
@@ -296,7 +296,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: ('Connection aborted.',",
-      "fetched_at": "2026-12-07 00:35:44 CST",
+      "fetched_at": "2026-12-08 05:00:25 CST",
       "depth": 0
     },
     {
@@ -307,7 +307,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: ('Connection aborted.',",
-      "fetched_at": "2026-12-07 00:35:48 CST",
+      "fetched_at": "2026-12-08 05:00:29 CST",
       "depth": 0
     },
     {
@@ -318,7 +318,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: ('Connection aborted.',",
-      "fetched_at": "2026-12-07 00:35:49 CST",
+      "fetched_at": "2026-12-08 05:00:30 CST",
       "depth": 0
     },
     {
@@ -329,7 +329,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: ('Connection aborted.',",
-      "fetched_at": "2026-12-07 00:35:50 CST",
+      "fetched_at": "2026-12-08 05:00:31 CST",
       "depth": 0
     },
     {
@@ -340,7 +340,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:51 CST",
+      "fetched_at": "2026-12-08 05:00:33 CST",
       "depth": 0
     },
     {
@@ -351,7 +351,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:52 CST",
+      "fetched_at": "2026-12-08 05:00:33 CST",
       "depth": 0
     },
     {
@@ -362,7 +362,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:52 CST",
+      "fetched_at": "2026-12-08 05:00:34 CST",
       "depth": 0
     },
     {
@@ -373,7 +373,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:53 CST",
+      "fetched_at": "2026-12-08 05:00:35 CST",
       "depth": 0
     },
     {
@@ -384,7 +384,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:35:56 CST",
+      "fetched_at": "2026-12-08 05:00:36 CST",
       "depth": 0
     },
     {
@@ -395,29 +395,29 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectTimeout: HTTPConnectionPool(host=",
-      "fetched_at": "2026-12-07 00:36:17 CST",
+      "fetched_at": "2026-12-08 05:00:57 CST",
       "depth": 0
     },
     {
       "id": "juhe_one_6",
-      "name": "[聚盒] 嗷呜备用",
+      "name": "[聚盒] 嗷呜2线",
       "url": "https://9763.kstore.vip/aowu.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:37 CST",
+      "fetched_at": "2026-12-08 05:01:18 CST",
       "depth": 0
     },
     {
       "id": "juhe_one_7",
-      "name": "[聚盒] 宝盒线路2026",
-      "url": "https://3043.kstore.space/bhvip/bh/bh2.json",
+      "name": "[聚盒] 牛二线路",
+      "url": "https://9280.kstore.space/wex.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:38 CST",
+      "fetched_at": "2026-12-08 05:01:18 CST",
       "depth": 0
     },
     {
@@ -428,7 +428,18 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:39 CST",
+      "fetched_at": "2026-12-08 05:01:19 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_9",
+      "name": "[聚盒] 挺好分享",
+      "url": "https://ztha.top/TVBox/thdjk.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:21 CST",
       "depth": 0
     },
     {
@@ -439,348 +450,337 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:40 CST",
+      "fetched_at": "2026-12-08 05:01:22 CST",
       "depth": 0
     },
     {
       "id": "juhe_one_11",
-      "name": "[聚盒] 牛二线路",
-      "url": "https://9280.kstore.space/wex.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:41 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_12",
       "name": "[聚盒] 小马线路",
       "url": "https://szyyds.cn/tv/x.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:44 CST",
+      "fetched_at": "2026-12-08 05:01:29 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_13",
-      "name": "[聚盒] 挺好分享",
-      "url": "https://ztha.top/TVBox/thdjk.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:46 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_15",
-      "name": "[聚盒] 月光宝盒源",
-      "url": "https://3043.kstore.space/bhvip/bh/box.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:47 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_16",
-      "name": "[聚盒] 分享者",
-      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:48 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_17",
-      "name": "[聚盒] 小盒子4K",
-      "url": "http://xhztv.top/4k.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:48 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_18",
-      "name": "[聚盒] 少儿频道",
-      "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:36:49 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_19",
-      "name": "[聚盒] 金鱼box接口",
-      "url": "http://mzrjk.top/VIP",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": false,
-      "fetch_status": "TooManyRedirects: Exceeded 30 redirects.",
-      "fetched_at": "2026-12-07 00:36:57 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_20",
+      "id": "juhe_one_12",
       "name": "[聚盒] 拾光趣乐屋",
       "url": "https://jiekou.netlify.app/svip.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:04 CST",
+      "fetched_at": "2026-12-08 05:01:29 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_21",
-      "name": "[聚盒] FongMI线路",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "id": "juhe_one_13",
+      "name": "[聚盒] 小盒子4K",
+      "url": "http://xhztv.top/4k.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:05 CST",
+      "fetched_at": "2026-12-08 05:01:29 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_22",
-      "name": "[聚盒] CandyMu",
-      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "id": "juhe_one_14",
+      "name": "[聚盒] 少儿频道",
+      "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:05 CST",
+      "fetched_at": "2026-12-08 05:01:30 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_23",
-      "name": "[聚盒] X4菠菜园增强",
-      "url": "https://0.wudaozhe.net/5/x4pro.json",
+      "id": "juhe_one_15",
+      "name": "[聚盒] 宝盒线路2026",
+      "url": "https://3043.kstore.space/bhvip/bh/bh2.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:05 CST",
+      "fetched_at": "2026-12-08 05:01:30 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_24",
-      "name": "[聚盒] X4菠菜园全量",
-      "url": "https://0.wudaozhe.net/5/x4all.json",
+      "id": "juhe_one_16",
+      "name": "[聚盒] 金鱼box接口",
+      "url": "http://mzrjk.top/VIP",
       "kind": "single",
       "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:05 CST",
+      "fetch_ok": false,
+      "fetch_status": "TooManyRedirects: Exceeded 30 redirects.",
+      "fetched_at": "2026-12-08 05:01:37 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_25",
-      "name": "[聚盒] 嗨哥魔改",
-      "url": "https://api.hgyx.vip/hgyx.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:06 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_26",
-      "name": "[聚盒] 南风线路",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:06 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_27",
-      "name": "[聚盒] 小盒子单仓",
-      "url": "http://xhztv.top/xhz",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:06 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_28",
-      "name": "[聚盒] 高天流云",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:06 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_29",
-      "name": "[聚盒] 香雅晴线",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:06 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_30",
-      "name": "[聚盒] 周J线路",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:07 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_31",
+      "id": "juhe_one_17",
       "name": "[聚盒] zhangqun1818",
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:07 CST",
+      "fetched_at": "2026-12-08 05:01:44 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_32",
-      "name": "[聚盒] 心魔在线",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "id": "juhe_one_18",
+      "name": "[聚盒] 小盒子单仓",
+      "url": "http://xhztv.top/xhz",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:07 CST",
+      "fetched_at": "2026-12-08 05:01:45 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_33",
-      "name": "[聚盒] 宝盒备用",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "id": "juhe_one_19",
+      "name": "[聚盒] 分享者",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:07 CST",
+      "fetched_at": "2026-12-08 05:01:47 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_34",
-      "name": "[聚盒] 传说线路",
-      "url": "http://tjf1100.serv00.net",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:10 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_35",
+      "id": "juhe_one_20",
       "name": "[聚盒] 饭太硬4",
       "url": "http://fty.888484.xyz/tv",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:10 CST",
+      "fetched_at": "2026-12-08 05:01:47 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_36",
-      "name": "[聚盒] X4菠菜园",
-      "url": "https://0.wudaozhe.net/5/x4.json",
+      "id": "juhe_one_21",
+      "name": "[聚盒] 健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:10 CST",
+      "fetched_at": "2026-12-08 05:01:47 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_37",
+      "id": "juhe_one_22",
+      "name": "[聚盒] 嗨哥魔改",
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:48 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_23",
+      "name": "[聚盒] 周J线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:48 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_24",
+      "name": "[聚盒] FongMI线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:49 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_25",
+      "name": "[聚盒] 高天流云",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:49 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_26",
+      "name": "[聚盒] X4菠菜园全量",
+      "url": "https://0.wudaozhe.net/5/x4all.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:49 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_27",
+      "name": "[聚盒] 香雅晴线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:50 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_28",
+      "name": "[聚盒] 南风线路",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:50 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_29",
+      "name": "[聚盒] 宝盒备用",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:50 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_30",
+      "name": "[聚盒] 心魔在线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:50 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_31",
       "name": "[聚盒] 黄金在线",
       "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:11 CST",
+      "fetched_at": "2026-12-08 05:01:50 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_38",
-      "name": "[聚盒] 分享在线",
-      "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:12 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_39",
-      "name": "[聚盒] Clun在线",
-      "url": "https://clun.top/box.json",
-      "kind": "single",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:12 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_one_40",
+      "id": "juhe_one_33",
       "name": "[聚盒] 东篱在线",
       "url": "https://chigua.eu.org",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:12 CST",
+      "fetched_at": "2026-12-08 05:01:51 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_41",
+      "id": "juhe_one_35",
+      "name": "[聚盒] Clun在线",
+      "url": "https://clun.top/box.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:51 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_36",
       "name": "[聚盒] 老张线路",
       "url": "https://zhangqun1818.serv00.net/zq/api.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:13 CST",
+      "fetched_at": "2026-12-08 05:01:52 CST",
       "depth": 0
     },
     {
-      "id": "juhe_one_42",
-      "name": "[聚盒] 月光宝盒1",
-      "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
+      "id": "juhe_one_37",
+      "name": "[聚盒] X4菠菜园增强",
+      "url": "https://0.wudaozhe.net/5/x4pro.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:13 CST",
+      "fetched_at": "2026-12-08 05:01:52 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_38",
+      "name": "[聚盒] ray",
+      "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:52 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_39",
+      "name": "[聚盒] X4菠菜园",
+      "url": "https://0.wudaozhe.net/5/x4.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:52 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_40",
+      "name": "[聚盒] 分享在线",
+      "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:53 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_41",
+      "name": "[聚盒] 传说线路",
+      "url": "http://tjf1100.serv00.net",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:56 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_one_42",
+      "name": "[聚盒] 月光宝盒源",
+      "url": "https://3043.kstore.space/bhvip/bh/box.json",
+      "kind": "single",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:01:56 CST",
       "depth": 0
     },
     {
@@ -791,18 +791,18 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:13 CST",
+      "fetched_at": "2026-12-08 05:01:56 CST",
       "depth": 0
     },
     {
       "id": "juhe_one_44",
-      "name": "[聚盒] ray",
-      "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+      "name": "[聚盒] 月光宝盒1",
+      "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:13 CST",
+      "fetched_at": "2026-12-08 05:01:57 CST",
       "depth": 0
     },
     {
@@ -813,7 +813,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-12-07 00:37:13 CST",
+      "fetched_at": "2026-12-08 05:01:57 CST",
       "depth": 0
     },
     {
@@ -824,7 +824,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:20 CST",
+      "fetched_at": "2026-12-08 05:02:01 CST",
       "depth": 0
     },
     {
@@ -835,7 +835,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:21 CST",
+      "fetched_at": "2026-12-08 05:02:01 CST",
       "depth": 0
     },
     {
@@ -846,7 +846,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:22 CST",
+      "fetched_at": "2026-12-08 05:02:02 CST",
       "depth": 0
     },
     {
@@ -857,7 +857,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:26 CST",
+      "fetched_at": "2026-12-08 05:02:05 CST",
       "depth": 0
     },
     {
@@ -868,7 +868,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:26 CST",
+      "fetched_at": "2026-12-08 05:02:05 CST",
       "depth": 0
     },
     {
@@ -879,7 +879,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:29 CST",
+      "fetched_at": "2026-12-08 05:02:07 CST",
       "depth": 0
     },
     {
@@ -890,7 +890,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:31 CST",
+      "fetched_at": "2026-12-08 05:02:09 CST",
       "depth": 0
     },
     {
@@ -901,7 +901,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-12-07 00:37:31 CST",
+      "fetched_at": "2026-12-08 05:02:09 CST",
       "depth": 0
     },
     {
@@ -912,7 +912,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-12-07 00:37:31 CST",
+      "fetched_at": "2026-12-08 05:02:10 CST",
       "depth": 0
     },
     {
@@ -923,7 +923,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-12-07 00:37:32 CST",
+      "fetched_at": "2026-12-08 05:02:10 CST",
       "depth": 0
     },
     {
@@ -934,7 +934,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-12-07 00:37:33 CST",
+      "fetched_at": "2026-12-08 05:02:11 CST",
       "depth": 0
     },
     {
@@ -945,7 +945,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-12-07 00:37:34 CST",
+      "fetched_at": "2026-12-08 05:02:12 CST",
       "depth": 0
     },
     {
@@ -956,7 +956,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: ('Connection aborted.',",
-      "fetched_at": "2026-12-07 00:37:35 CST",
+      "fetched_at": "2026-12-08 05:02:13 CST",
       "depth": 0
     },
     {
@@ -966,8 +966,8 @@
       "kind": "single",
       "adult": false,
       "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:36 CST",
+      "fetch_status": "直连成功",
+      "fetched_at": "2026-12-08 05:02:14 CST",
       "depth": 0
     },
     {
@@ -978,7 +978,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:37 CST",
+      "fetched_at": "2026-12-08 05:02:15 CST",
       "depth": 0
     },
     {
@@ -989,7 +989,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-12-07 00:37:37 CST",
+      "fetched_at": "2026-12-08 05:02:16 CST",
       "depth": 0
     },
     {
@@ -1000,7 +1000,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "401",
-      "fetched_at": "2026-12-07 00:37:39 CST",
+      "fetched_at": "2026-12-08 05:02:17 CST",
       "depth": 0
     },
     {
@@ -1011,7 +1011,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-12-07 00:37:39 CST",
+      "fetched_at": "2026-12-08 05:02:18 CST",
       "depth": 0
     },
     {
@@ -1022,7 +1022,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "401",
-      "fetched_at": "2026-12-07 00:37:40 CST",
+      "fetched_at": "2026-12-08 05:02:18 CST",
       "depth": 0
     },
     {
@@ -1033,7 +1033,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:41 CST",
+      "fetched_at": "2026-12-08 05:02:19 CST",
       "depth": 0
     },
     {
@@ -1044,7 +1044,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPSConnectionPool(hos",
-      "fetched_at": "2026-12-07 00:37:42 CST",
+      "fetched_at": "2026-12-08 05:02:20 CST",
       "depth": 0
     },
     {
@@ -1055,7 +1055,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:42 CST",
+      "fetched_at": "2026-12-08 05:02:21 CST",
       "depth": 0
     },
     {
@@ -1066,7 +1066,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-12-07 00:37:43 CST",
+      "fetched_at": "2026-12-08 05:02:21 CST",
       "depth": 0
     },
     {
@@ -1077,7 +1077,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "403",
-      "fetched_at": "2026-12-07 00:37:44 CST",
+      "fetched_at": "2026-12-08 05:02:22 CST",
       "depth": 0
     },
     {
@@ -1088,29 +1088,29 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "ConnectionError: HTTPConnectionPool(host",
-      "fetched_at": "2026-12-07 00:37:45 CST",
+      "fetched_at": "2026-12-08 05:02:23 CST",
       "depth": 0
     },
     {
       "id": "juhe_many_0",
-      "name": "[聚盒多仓] 小盒子多仓（备）",
-      "url": "http://xhztv.top/DC.txt",
-      "kind": "list",
-      "adult": false,
-      "fetch_ok": true,
-      "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:45 CST",
-      "depth": 0
-    },
-    {
-      "id": "juhe_many_1",
       "name": "[聚盒多仓] 挺好分享多仓",
       "url": "http://ztha.top/TVBox/GYCK.json",
       "kind": "list",
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:47 CST",
+      "fetched_at": "2026-12-08 05:02:25 CST",
+      "depth": 0
+    },
+    {
+      "id": "juhe_many_1",
+      "name": "[聚盒多仓] 小盒子多仓（备）",
+      "url": "http://xhztv.top/DC.txt",
+      "kind": "list",
+      "adult": false,
+      "fetch_ok": true,
+      "fetch_status": "200",
+      "fetched_at": "2026-12-08 05:02:25 CST",
       "depth": 0
     },
     {
@@ -1121,7 +1121,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:48 CST",
+      "fetched_at": "2026-12-08 05:02:25 CST",
       "depth": 0
     },
     {
@@ -1132,7 +1132,7 @@
       "adult": false,
       "fetch_ok": true,
       "fetch_status": "200",
-      "fetched_at": "2026-12-07 00:37:48 CST",
+      "fetched_at": "2026-12-08 05:02:26 CST",
       "depth": 0
     },
     {
@@ -1143,7 +1143,7 @@
       "adult": false,
       "fetch_ok": false,
       "fetch_status": "404",
-      "fetched_at": "2026-12-07 00:37:49 CST",
+      "fetched_at": "2026-12-08 05:02:26 CST",
       "depth": 0
     }
   ],
@@ -2285,15 +2285,6 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "276dbee4ae",
-      "name": "124.71.19.220单仓(备用)",
-      "url": "http://124.71.19.220/c/1",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "67626e21fb",
       "name": "❤4KVIP线路❤",
       "url": "https://700sjro44343.vicp.fun/240731/one/",
@@ -2354,7 +2345,7 @@
     },
     {
       "id": "2e273f12b1",
-      "name": "[聚盒] 嗷呜备用",
+      "name": "[聚盒] 嗷呜2线",
       "url": "https://9763.kstore.vip/aowu.json",
       "from": "用户提供",
       "adult": false,
@@ -2362,9 +2353,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "4579135165",
-      "name": "[聚盒] 宝盒线路2026",
-      "url": "https://3043.kstore.space/bhvip/bh/bh2.json",
+      "id": "cde5f9547d",
+      "name": "[聚盒] 牛二线路",
+      "url": "https://9280.kstore.space/wex.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2389,36 +2380,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "cde5f9547d",
-      "name": "[聚盒] 牛二线路",
-      "url": "https://9280.kstore.space/wex.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "7fb66d001b",
       "name": "[聚盒] 小马线路",
       "url": "https://szyyds.cn/tv/x.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "fef0646a1e",
-      "name": "[聚盒] 月光宝盒源",
-      "url": "https://3043.kstore.space/bhvip/bh/box.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "5fcbd85eb3",
-      "name": "[聚盒] 分享者",
-      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2434,99 +2398,18 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "ec75a8ce40",
-      "name": "[聚盒] FongMI线路",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "id": "4579135165",
+      "name": "[聚盒] 宝盒线路2026",
+      "url": "https://3043.kstore.space/bhvip/bh/bh2.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
       "note": "完整配置(含sites)"
     },
     {
-      "id": "aeaac2d46e",
-      "name": "[聚盒] CandyMu",
-      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "e2bf28d20f",
-      "name": "[聚盒] X4菠菜园增强",
-      "url": "https://0.wudaozhe.net/5/x4pro.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "17448ed016",
-      "name": "[聚盒] X4菠菜园全量",
-      "url": "https://0.wudaozhe.net/5/x4all.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "c47bf7e69f",
-      "name": "[聚盒] 嗨哥魔改",
-      "url": "https://api.hgyx.vip/hgyx.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "5601835663",
-      "name": "[聚盒] 南风线路",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "81a7add5be",
-      "name": "[聚盒] 高天流云",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "7b8852d9ed",
-      "name": "[聚盒] 周J线路",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "fb1dc6aca1",
-      "name": "[聚盒] 心魔在线",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "9f87cc35da",
-      "name": "[聚盒] 宝盒备用",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
-      "id": "fa20cb63a3",
-      "name": "[聚盒] 传说线路",
-      "url": "http://tjf1100.serv00.net",
+      "id": "5fcbd85eb3",
+      "name": "[聚盒] 分享者",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2542,9 +2425,81 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "e21b997a84",
-      "name": "[聚盒] X4菠菜园",
-      "url": "https://0.wudaozhe.net/5/x4.json",
+      "id": "aeaac2d46e",
+      "name": "[聚盒] 健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "c47bf7e69f",
+      "name": "[聚盒] 嗨哥魔改",
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "7b8852d9ed",
+      "name": "[聚盒] 周J线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "ec75a8ce40",
+      "name": "[聚盒] FongMI线路",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "81a7add5be",
+      "name": "[聚盒] 高天流云",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "17448ed016",
+      "name": "[聚盒] X4菠菜园全量",
+      "url": "https://0.wudaozhe.net/5/x4all.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "5601835663",
+      "name": "[聚盒] 南风线路",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "9f87cc35da",
+      "name": "[聚盒] 宝盒备用",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "fb1dc6aca1",
+      "name": "[聚盒] 心魔在线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2560,9 +2515,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "c771ef9cc4",
-      "name": "[聚盒] 分享在线",
-      "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
+      "id": "7e0ec1a3bf",
+      "name": "[聚盒] 东篱在线",
+      "url": "https://chigua.eu.org",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2578,15 +2533,6 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "7e0ec1a3bf",
-      "name": "[聚盒] 东篱在线",
-      "url": "https://chigua.eu.org",
-      "from": "用户提供",
-      "adult": false,
-      "kind": "single",
-      "note": "完整配置(含sites)"
-    },
-    {
       "id": "46ae613fbb",
       "name": "[聚盒] 老张线路",
       "url": "https://zhangqun1818.serv00.net/zq/api.json",
@@ -2596,9 +2542,54 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "eafae7b9cf",
-      "name": "[聚盒] 月光宝盒1",
-      "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
+      "id": "e2bf28d20f",
+      "name": "[聚盒] X4菠菜园增强",
+      "url": "https://0.wudaozhe.net/5/x4pro.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "522e16e2e3",
+      "name": "[聚盒] ray",
+      "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "e21b997a84",
+      "name": "[聚盒] X4菠菜园",
+      "url": "https://0.wudaozhe.net/5/x4.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "c771ef9cc4",
+      "name": "[聚盒] 分享在线",
+      "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "fa20cb63a3",
+      "name": "[聚盒] 传说线路",
+      "url": "http://tjf1100.serv00.net",
+      "from": "用户提供",
+      "adult": false,
+      "kind": "single",
+      "note": "完整配置(含sites)"
+    },
+    {
+      "id": "fef0646a1e",
+      "name": "[聚盒] 月光宝盒源",
+      "url": "https://3043.kstore.space/bhvip/bh/box.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2614,9 +2605,9 @@
       "note": "完整配置(含sites)"
     },
     {
-      "id": "522e16e2e3",
-      "name": "[聚盒] ray",
-      "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+      "id": "eafae7b9cf",
+      "name": "[聚盒] 月光宝盒1",
+      "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
       "from": "用户提供",
       "adult": false,
       "kind": "single",
@@ -2720,46 +2711,6 @@
       "adult": false,
       "kind": "single",
       "note": "完整配置(含sites)"
-    },
-    {
-      "id": "55aa114c28",
-      "name": "饭太硬",
-      "url": "http://www.xn--sss604efuw.com/tv",
-      "from": "[聚盒多仓] 小盒子多仓（备）",
-      "adult": false,
-      "note": ""
-    },
-    {
-      "id": "6e4029a49b",
-      "name": "肥猫",
-      "url": "http://xn--z7x900a.com",
-      "from": "[聚盒多仓] 小盒子多仓（备）",
-      "adult": false,
-      "note": ""
-    },
-    {
-      "id": "ae76ad98c2",
-      "name": "盒子迷",
-      "url": "https://xn--i8sz35d1yr.top/禁止贩卖",
-      "from": "[聚盒多仓] 小盒子多仓（备）",
-      "adult": false,
-      "note": ""
-    },
-    {
-      "id": "4d2df76122",
-      "name": "饭太硬3",
-      "url": "http://www.xn--sss604efuw.art/tv",
-      "from": "[聚盒多仓] 小盒子多仓（备）",
-      "adult": false,
-      "note": ""
-    },
-    {
-      "id": "955eb11ea7",
-      "name": "饭太硬4",
-      "url": "http://fty.xxooo.cf/tv",
-      "from": "[聚盒多仓] 小盒子多仓（备）",
-      "adult": false,
-      "note": ""
     },
     {
       "id": "6063684819",
@@ -2870,6 +2821,46 @@
       "name": "🍨饭硬专线",
       "url": "http://www.xn--sss604efuw.cc/tv",
       "from": "[聚盒多仓] 挺好分享多仓",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "55aa114c28",
+      "name": "饭太硬",
+      "url": "http://www.xn--sss604efuw.com/tv",
+      "from": "[聚盒多仓] 小盒子多仓（备）",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "6e4029a49b",
+      "name": "肥猫",
+      "url": "http://xn--z7x900a.com",
+      "from": "[聚盒多仓] 小盒子多仓（备）",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "ae76ad98c2",
+      "name": "盒子迷",
+      "url": "https://xn--i8sz35d1yr.top/禁止贩卖",
+      "from": "[聚盒多仓] 小盒子多仓（备）",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "4d2df76122",
+      "name": "饭太硬3",
+      "url": "http://www.xn--sss604efuw.art/tv",
+      "from": "[聚盒多仓] 小盒子多仓（备）",
+      "adult": false,
+      "note": ""
+    },
+    {
+      "id": "955eb11ea7",
+      "name": "饭太硬4",
+      "url": "http://fty.xxooo.cf/tv",
+      "from": "[聚盒多仓] 小盒子多仓（备）",
       "adult": false,
       "note": ""
     },
