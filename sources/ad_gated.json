@@ -1,5 +1,20 @@
 {
   "note": "这些源启用前会先显示广告落地页, 已降至订阅末尾且不进入快速精选, 仅作备用",
-  "count": 0,
-  "urls": []
+  "count": 2,
+  "urls": [
+    {
+      "name": "103. 影视仓官方(one)",
+      "url": "https://700sjro44343.vicp.fun/240731/one/",
+      "group": "用户提供",
+      "ad_marker": "adsbygoogle",
+      "latency": 1.53
+    },
+    {
+      "name": "104. [聚盒] 影视仓单线",
+      "url": "http://xn--5mqx81b535a.com/",
+      "group": "用户提供",
+      "ad_marker": "adsbygoogle",
+      "latency": 2.24
+    }
+  ]
 }

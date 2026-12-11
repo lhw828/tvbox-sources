@@ -12,12 +12,6 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "玩盒助手",
-    "url": "https://chuanshuo.77blog.cn/tv.json",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "TV",
     "url": "http://tv.nxog.top/m",
     "http": 403,
@@ -27,6 +21,12 @@
     "name": "小米",
     "url": "http://www.mpanso.com/小米/DEMO.json",
     "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "玩盒助手",
+    "url": "https://chuanshuo.77blog.cn/tv.json",
+    "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -48,6 +48,18 @@
     "reason": "直连不可达/上游失效"
   },
   {
+    "name": "饭太硬",
+    "url": "http://www.xn--sss604efuw.net/tv",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "摸鱼儿",
+    "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.com",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
     "name": "盐枭",
     "url": "https://9xi4o.tk/tvbox.json",
     "http": 0,
@@ -56,12 +68,6 @@
   {
     "name": "蜗牛科技",
     "url": "https://tv.xn--11x555b.top/svip",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "摸鱼儿",
-    "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.com",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -78,8 +84,20 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "饭太硬",
-    "url": "http://www.xn--sss604efuw.net/tv",
+    "name": "小脑斧",
+    "url": "https://6492.kstore.space/xnf/xnf.json",
+    "http": 401,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 少儿频道",
+    "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "雷蒙",
+    "url": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -90,39 +108,21 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 少儿频道",
-    "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "小脑斧",
-    "url": "https://6492.kstore.space/xnf/xnf.json",
-    "http": 401,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "雷蒙",
-    "url": "https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/lempg.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "环宇轩",
-    "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/xnftv/xnf/main/hyxuan.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "青龙",
-    "url": "https://gitee.com/yiwu369/6758/raw/master/青龙/1.json",
-    "http": 423,
+    "name": "PizazzGY",
+    "url": "https://github.moeyy.xyz/https://github.com/PizazzGY/TVBox/blob/main/api.json",
+    "http": 404,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "傻逼线路（验证码777）",
     "url": "https://fmbox.cc",
     "http": 403,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "环宇轩",
+    "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/xnftv/xnf/main/hyxuan.json",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -138,6 +138,18 @@
     "reason": "直连不可达/上游失效"
   },
   {
+    "name": "青龙",
+    "url": "https://gitee.com/yiwu369/6758/raw/master/青龙/1.json",
+    "http": 423,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "南风",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
     "name": "多多",
     "url": "https://o.nxog.top/apitv.php?id=12",
     "http": 404,
@@ -150,9 +162,15 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "蓝天",
-    "url": "https://gitee.com/ltby1/vip/raw/master/蓝天白云.json",
-    "http": 423,
+    "name": "潇洒",
+    "url": "https://9877.kstore.space/AnotherD/api.json",
+    "http": 502,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "残月",
+    "url": "https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -162,21 +180,9 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "PizazzGY",
-    "url": "https://github.moeyy.xyz/https://github.com/PizazzGY/TVBox/blob/main/api.json",
-    "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "南风",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "残月",
-    "url": "https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json",
-    "http": 200,
+    "name": "蓝天",
+    "url": "https://gitee.com/ltby1/vip/raw/master/蓝天白云.json",
+    "http": 423,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -188,6 +194,12 @@
   {
     "name": "嗷呜",
     "url": "http://itv666.cc/aowu/config.webp",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "肥猫",
+    "url": "https://肥猫.com",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -210,15 +222,9 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🍎双龙主仓",
-    "url": "https://xn--aooa-mb1gy821b.v.nxog.top/nxog/oua.php?b=ao双龙oa",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "肥猫",
-    "url": "https://肥猫.com",
-    "http": 200,
+    "name": "乐哥短剧",
+    "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/dj.json",
+    "http": 404,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -228,14 +234,32 @@
     "reason": "直连不可达/上游失效"
   },
   {
+    "name": "🍑天微仓库",
+    "url": "https://tvkj.top/DC.txt",
+    "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
     "name": "☘️雷电/tvbox/dc.txt",
     "url": "clan://localhost/Pictures/tvbox/dc.txt",
     "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🍑天微仓库",
-    "url": "https://tvkj.top/DC.txt",
+    "name": "🍎双龙主仓",
+    "url": "https://xn--aooa-mb1gy821b.v.nxog.top/nxog/oua.php?b=ao双龙oa",
+    "http": 0,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🐹青龙线路",
+    "url": "https://gitee.com/yiwu369/6758/raw/master/1.json",
+    "http": 423,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🚀One线路",
+    "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
     "http": 404,
     "reason": "直连不可达/上游失效"
   },
@@ -246,20 +270,14 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🚀One线路",
-    "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
-    "http": 404,
+    "name": "🐹月光线路",
+    "url": "https://ghproxy.cn/https://raw.githubusercontent.com/guot55/yg/main/ygbox.json",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "👽饭太硬👿",
     "url": "https://www.xn--sss604efuw.cc/tv",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🐹月光线路",
-    "url": "https://ghproxy.cn/https://raw.githubusercontent.com/guot55/yg/main/ygbox.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -282,24 +300,6 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🍐吾爱仓库",
-    "url": "http://liucn.cc/box/d2.txt",
-    "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🐹青龙线路",
-    "url": "https://gitee.com/yiwu369/6758/raw/master/1.json",
-    "http": 423,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🥝多多仓库",
-    "url": "http://liucn.cc/bs/d4.txt",
-    "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "🌈欧歌🌈",
     "url": "https://xn--dkw0c.v.nxog.top/m/",
     "http": 0,
@@ -318,9 +318,15 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🐼肥猫🐼",
-    "url": "http://xn--z7x900a.net/tv",
-    "http": 200,
+    "name": "🍐吾爱仓库",
+    "url": "http://liucn.cc/box/d2.txt",
+    "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🥝多多仓库",
+    "url": "http://liucn.cc/bs/d4.txt",
+    "http": 404,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -336,14 +342,8 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "巧技",
-    "url": "http://pandown.pro/tvbox/tvbox.json",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🚀游魂┃摸鱼",
-    "url": "https://www.iyouhun.com/tv/my",
+    "name": "🐼肥猫🐼",
+    "url": "http://xn--z7x900a.net/tv",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -354,14 +354,20 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "潇洒",
-    "url": "https://9877.kstore.space/AnotherD/api.json",
+    "name": "巧技",
+    "url": "http://pandown.pro/tvbox/tvbox.json",
     "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "🚀游魂┃小虎斑",
     "url": "https://www.iyouhun.com/tv/xhb",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🐯虎斑🐯",
+    "url": "http://hb.xn--yet24tmq1a.site:25252/仅供测试",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -396,6 +402,12 @@
     "reason": "直连不可达/上游失效"
   },
   {
+    "name": "👼游魂┃少儿频道",
+    "url": "https://www.iyouhun.com/tv/sepd",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
     "name": "👿小米👿",
     "url": "https://www.tangsan.fun/tv",
     "http": 0,
@@ -408,8 +420,14 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "👼游魂┃少儿频道",
-    "url": "https://www.iyouhun.com/tv/sepd",
+    "name": "[聚盒] 机缘巧盒凯弟1",
+    "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+    "http": 429,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 拾光趣乐屋",
+    "url": "https://jiekou.netlify.app/svip.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -420,44 +438,8 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 拾光趣乐屋",
-    "url": "https://jiekou.netlify.app/svip.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] X4菠菜园增强",
-    "url": "https://0.wudaozhe.net/5/x4pro.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] X4菠菜园全量",
-    "url": "https://0.wudaozhe.net/5/x4all.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "❤4KVIP线路❤",
-    "url": "https://700sjro44343.vicp.fun/240731/one/",
-    "http": 302,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] 南风线路",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "[聚盒] 黄金在线",
     "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] 东篱在线",
-    "url": "https://chigua.eu.org",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -468,15 +450,33 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🐯虎斑🐯",
-    "url": "http://hb.xn--yet24tmq1a.site:25252/仅供测试",
+    "name": "[聚盒] X4菠菜园全量",
+    "url": "https://0.wudaozhe.net/5/x4all.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 月光宝盒1",
-    "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
+    "name": "[聚盒] X4菠菜园增强",
+    "url": "https://0.wudaozhe.net/5/x4pro.json",
     "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 南风线路",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 东篱在线",
+    "url": "https://chigua.eu.org",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 分享在线",
+    "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
+    "http": 404,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -492,26 +492,14 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 分享在线",
-    "url": "http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json",
-    "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "[聚盒] 分享者",
     "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 饭太硬3",
-    "url": "http://www.饭太硬.art/tv",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "饭太硬3",
-    "url": "http://www.xn--sss604efuw.art/tv",
+    "name": "[聚盒] 月光宝盒1",
+    "url": "https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -528,15 +516,15 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "饭太硬4",
-    "url": "http://fty.xxooo.cf/tv",
-    "http": 0,
+    "name": "[聚盒] 饭太硬3",
+    "url": "http://www.饭太硬.art/tv",
+    "http": 404,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "肥猫",
-    "url": "http://xn--z7x900a.com",
-    "http": 200,
+    "name": "🚀小虎斑线",
+    "url": "https://hb.xyyh.online/tvbox",
+    "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -546,8 +534,8 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🚀小虎斑线",
-    "url": "https://hb.xyyh.online/tvbox",
+    "name": "🚀宝盒线路",
+    "url": "http://mzjk.top/禁止贩卖",
     "http": 0,
     "reason": "直连不可达/上游失效"
   },
@@ -564,20 +552,8 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🚀宝盒线路",
-    "url": "http://mzjk.top/禁止贩卖",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "🚀毒盒线路",
     "url": "https://xn--8owq8u.com/tv/",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🌠公众号丨挺好专享",
-    "url": "https://zthaa.top/thzx/th.json",
     "http": 0,
     "reason": "直连不可达/上游失效"
   },
@@ -588,20 +564,50 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "饭太硬",
-    "url": "http://www.xn--sss604efuw.com/tv",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] 英格里希嗷呜",
-    "url": "http://www.英格里希嗷呜.top/tv",
-    "http": 200,
+    "name": "🌠公众号丨挺好专享",
+    "url": "https://zthaa.top/thzx/th.json",
+    "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "🍨饭硬专线",
     "url": "http://www.xn--sss604efuw.cc/tv",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 传说线路",
+    "url": "http://tjf1100.serv00.net",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "肥猫",
+    "url": "http://xn--z7x900a.com",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "饭太硬4",
+    "url": "http://fty.xxooo.cf/tv",
+    "http": 0,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "饭太硬3",
+    "url": "http://www.xn--sss604efuw.art/tv",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🐔肥猫",
+    "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/接口禁止贩卖",
+    "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 英格里希嗷呜",
+    "url": "http://www.英格里希嗷呜.top/tv",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -612,21 +618,9 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🍯影视仓",
-    "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
-    "http": 401,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "🐔肥猫",
-    "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/接口禁止贩卖",
-    "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] 传说线路",
-    "url": "http://tjf1100.serv00.net",
-    "http": 200,
+    "name": "🦆神仙线路",
+    "url": "http://dp.sxtv.top:88/img",
+    "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -642,15 +636,15 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🦆神仙线路",
-    "url": "http://dp.sxtv.top:88/img",
-    "http": 0,
+    "name": "🍯影视仓",
+    "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
+    "http": 401,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🦉飘零",
-    "url": "https://100km.top/0",
-    "http": 0,
+    "name": "🚀青龙影线",
+    "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
+    "http": 423,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -662,6 +656,12 @@
   {
     "name": "🚀喵影视",
     "url": "http://meowtv.cn/tv",
+    "http": 0,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🦉飘零",
+    "url": "https://100km.top/0",
     "http": 0,
     "reason": "直连不可达/上游失效"
   },
@@ -678,9 +678,21 @@
     "reason": "直连不可达/上游失效"
   },
   {
+    "name": "饭太硬",
+    "url": "http://www.xn--sss604efuw.com/tv",
+    "http": 200,
+    "reason": "直连不可达/上游失效"
+  },
+  {
     "name": "D佬📚在线",
     "url": "http://2883.kstore.space/nzk/nzk0722.json",
     "http": 401,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "🚀蓝天线路",
+    "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
+    "http": 423,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -690,26 +702,14 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "SVIP📚在线",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "备用📚在线",
-    "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
-    "http": 200,
+    "name": "PG📚在线",
+    "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
+    "http": 403,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "真訫📚在线",
     "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json",
-    "http": 403,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "PG📚在线",
-    "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
     "http": 403,
     "reason": "直连不可达/上游失效"
   },
@@ -720,21 +720,45 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🚀蓝天线路",
-    "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
-    "http": 423,
+    "name": "[聚盒] 小虎斑",
+    "url": "http://hb.小虎斑.site:25252/仅供测试",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "🚀青龙影线",
-    "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
-    "http": 423,
+    "name": "备用📚在线",
+    "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+    "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "SVIP📚在线",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+    "http": 404,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "短剧📚在线",
+    "url": "http://jiduo.3116598.xyz",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
     "name": "琉芸📚在线",
     "url": "https://git.acwing.com/999/tvbox/-/raw/main/%E5%BD%B1%E8%A7%86.json",
     "http": 403,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "剧场📚在线",
+    "url": "https://xn--fjq53n.xyz/dj.json",
+    "http": 0,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "听书📚在线",
+    "url": "https://xn--fjq53n.xyz/Ting/Tshu.json",
+    "http": 0,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -750,26 +774,14 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "剧场📚在线",
-    "url": "https://xn--fjq53n.xyz/dj.json",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "刺刺📚在线",
     "url": "https://d.kstore.dev/download/8975/刺刺专用音乐接口.json",
     "http": 502,
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "听书📚在线",
-    "url": "https://xn--fjq53n.xyz/Ting/Tshu.json",
-    "http": 0,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "短剧📚在线",
-    "url": "http://jiduo.3116598.xyz",
+    "name": "蜂蜜📚在线",
+    "url": "https://qu.ax/uanw.json",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -786,27 +798,9 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "蜂蜜📚在线",
-    "url": "https://qu.ax/uanw.json",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
     "name": "各种网盘📚在线",
     "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
     "http": 404,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "传说📚在线",
-    "url": "http://tjf1100.serv00.net/",
-    "http": 200,
-    "reason": "直连不可达/上游失效"
-  },
-  {
-    "name": "[聚盒] 肥猫.net",
-    "url": "http://肥猫.net/",
-    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
@@ -816,8 +810,8 @@
     "reason": "直连不可达/上游失效"
   },
   {
-    "name": "[聚盒] 小虎斑",
-    "url": "http://hb.小虎斑.site:25252/仅供测试",
+    "name": "传说📚在线",
+    "url": "http://tjf1100.serv00.net/",
     "http": 200,
     "reason": "直连不可达/上游失效"
   },
@@ -831,6 +825,12 @@
     "name": "小米📚在线",
     "url": "http://miqk.cc/小米/DEMO.json",
     "http": 0,
+    "reason": "直连不可达/上游失效"
+  },
+  {
+    "name": "[聚盒] 肥猫.net",
+    "url": "http://肥猫.net/",
+    "http": 200,
     "reason": "直连不可达/上游失效"
   },
   {
