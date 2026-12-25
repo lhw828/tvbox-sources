@@ -49,14 +49,14 @@ TRACE Sport Stars,https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.
 TRACE Sport Stars「老刘备」,mitv://generationnexxxt.com:19806/b0cb233f10e84f29910fa38e15a07035
 TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 广西国际,https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
+浙江国际「老刘备」,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江国际「vbsky备用」,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-浙江国际「vbsky备用」,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
+浙江国际「vbsky备用」,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 浙江国际「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
+浙江国际「iptvorg备用」,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 浙江国际「老刘备」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江国际「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江国际「iptvorg备用」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-浙江国际「iptvorg备用」,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-浙江国际「vbsky备用」,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 湖南国际,http://175.0.51.26:8899/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 香港国际财经台,mitv://generationnexxxt.com:19806/6aa47af091b54d618d1513b1bc23b0b9

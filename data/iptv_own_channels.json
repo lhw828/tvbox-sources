@@ -1,12 +1,23 @@
 {
-  "built_at": "2026-12-24 23:11:16 CST",
-  "total_channels": 1297,
-  "verified_channels": 319,
+  "built_at": "2026-12-25 23:16:44 CST",
+  "total_channels": 1298,
+  "verified_channels": 320,
   "channels": {
     "浙江卫视": {
       "name": "浙江卫视",
       "group": "卫视",
       "lines": [
+        {
+          "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+          "src": "akira网络",
+          "raw_name": "浙江卫视",
+          "raw_group": "卫视",
+          "probed": true,
+          "ok": true,
+          "latency": 0.28,
+          "code": 200,
+          "tier": 0
+        },
         {
           "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
           "src": "vbsky备用",
@@ -14,7 +25,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.35,
+          "latency": 0.28,
           "code": 200,
           "tier": 0
         },
@@ -25,7 +36,7 @@
           "raw_group": "综合",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -36,7 +47,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -47,18 +58,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.57,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -69,7 +69,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -80,18 +80,18 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.77,
+          "latency": 0.86,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
-          "src": "akira网络",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
+          "src": "vbsky备用",
           "raw_name": "浙江卫视",
-          "raw_group": "卫视",
+          "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.42,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         },
@@ -102,7 +102,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.76,
+          "latency": 1.57,
           "code": 200,
           "tier": 0
         },
@@ -284,7 +284,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -295,7 +295,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
+          "latency": 0.44,
           "code": 200,
           "tier": 0
         },
@@ -306,7 +306,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.34,
+          "latency": 1.1,
           "code": 200,
           "tier": 0
         },
@@ -411,18 +411,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
-          "src": "iptvorg备用",
-          "raw_name": "CCTV-1",
-          "raw_group": "其他",
-          "probed": true,
-          "ok": true,
-          "latency": 1.3,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -433,7 +422,18 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.86,
+          "latency": 1.1,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 1.2,
           "code": 200,
           "tier": 0
         },
@@ -466,7 +466,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": false,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 1
         },
@@ -560,9 +560,20 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.16,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-2 财经",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.17,
+          "code": 200,
+          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/ce08ee69cea5402c99bf285704eac3e5",
@@ -583,17 +594,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-2 财经",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -665,7 +665,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -676,20 +676,9 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.4,
+          "latency": 2.64,
           "code": 200,
           "tier": 0
-        },
-        {
-          "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "CCTV3",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.05,
-          "code": 200,
-          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/784f6703531044be9cee14b793948d30",
@@ -781,7 +770,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -792,7 +781,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.0,
+          "latency": 0.92,
           "code": 200,
           "tier": 0
         },
@@ -803,7 +792,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.17,
+          "latency": 0.93,
           "code": 200,
           "tier": 0
         },
@@ -814,9 +803,9 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.99,
+          "latency": 0.94,
           "code": 200,
-          "tier": 1
+          "tier": 0
         },
         {
           "url": "mitv://generationnexxxt.com:19806/50c3e18e04bf478db59251455cf3d309",
@@ -924,6 +913,17 @@
       "group": "央视",
       "lines": [
         {
+          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-5 体育",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 3.74,
+          "code": 200,
+          "tier": 1
+        },
+        {
           "url": "mitv://generationnexxxt.com:19806/7d00bdeddb6c422796e62ae9e8b9398d",
           "src": "老刘备",
           "raw_name": "CCTV5",
@@ -964,17 +964,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-5 体育",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -1123,7 +1112,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         },
@@ -1134,7 +1123,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.1,
+          "latency": 0.22,
           "code": 200,
           "tier": 0
         },
@@ -1145,7 +1134,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.33,
+          "latency": 1.32,
           "code": 200,
           "tier": 0
         },
@@ -1239,7 +1228,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.06,
+          "latency": 0.82,
           "code": 200,
           "tier": 0
         },
@@ -1250,7 +1239,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.88,
           "code": 200,
           "tier": 1
         },
@@ -1333,29 +1322,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "CCTV8",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.46,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "CCTV8",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.73,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -1366,7 +1333,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.23,
+          "latency": 0.75,
           "code": 200,
           "tier": 0
         },
@@ -1482,7 +1449,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.1,
+          "latency": 0.06,
           "code": 200,
           "tier": 0
         },
@@ -1493,7 +1460,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.1,
+          "latency": 0.9,
           "code": 200,
           "tier": 0
         },
@@ -1587,20 +1554,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
-        },
-        {
-          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-10 科教",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.02,
-          "code": 200,
-          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/db6e0eae415d4d3c80389e51f8aac382",
@@ -1621,6 +1577,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-10 科教",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -1692,9 +1659,20 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.09,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-11 戏曲",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.24,
+          "code": 200,
+          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/aed547d30ca64a089f9b9adad8d9ee91",
@@ -1715,17 +1693,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-11 戏曲",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -1797,20 +1764,20 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "CCTV12",
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-12 社会与法",
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.47,
+          "latency": 0.82,
           "code": 200,
-          "tier": 0
+          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/70a7e5f93ab14d978706c237fe142277",
@@ -1831,17 +1798,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-12 社会与法",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -1913,20 +1869,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.06,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
-        },
-        {
-          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvchild_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-14 少儿",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.18,
-          "code": 200,
-          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/5ce5a7ff03b541cc8ef405312b4fec09",
@@ -1947,6 +1892,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvchild_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-14 少儿",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -2018,7 +1974,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         },
@@ -2029,7 +1985,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.14,
+          "latency": 0.83,
           "code": 200,
           "tier": 0
         },
@@ -2210,17 +2166,6 @@
       "name": "天津卫视",
       "group": "卫视",
       "lines": [
-        {
-          "url": "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "天津卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.15,
-          "code": 200,
-          "tier": 1
-        },
         {
           "url": "mitv://generationnexxxt.com:19806/0d7fa1ec8c4348e29bc3f09a38ae3691",
           "src": "老刘备",
@@ -2736,7 +2681,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.9,
+          "latency": 0.61,
           "code": 200,
           "tier": 0
         },
@@ -2747,7 +2692,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.9,
+          "latency": 0.61,
           "code": 200,
           "tier": 0
         },
@@ -2758,7 +2703,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 0.65,
           "code": 200,
           "tier": 0
         },
@@ -2769,7 +2714,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 0.65,
           "code": 200,
           "tier": 0
         },
@@ -2780,7 +2725,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.12,
+          "latency": 3.08,
           "code": 200,
           "tier": 0
         },
@@ -3060,17 +3005,6 @@
       "name": "江西卫视",
       "group": "卫视",
       "lines": [
-        {
-          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "江西卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.38,
-          "code": 200,
-          "tier": 0
-        },
         {
           "url": "mitv://generationnexxxt.com:19806/d3548b106a7d45b4972427c3a75135ab",
           "src": "老刘备",
@@ -3431,7 +3365,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.53,
           "code": 200,
           "tier": 0
         },
@@ -3602,35 +3536,13 @@
       "group": "卫视",
       "lines": [
         {
-          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-          "src": "akira网络",
-          "raw_name": "湖南卫视4K",
-          "raw_group": "卫视",
-          "probed": true,
-          "ok": true,
-          "latency": 0.95,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "湖南卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.95,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
           "src": "vbsky备用",
           "raw_name": "湖南卫视",
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.33,
+          "latency": 1.66,
           "code": 200,
           "tier": 0
         },
@@ -3641,7 +3553,29 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.33,
+          "latency": 1.66,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+          "src": "akira网络",
+          "raw_name": "湖南卫视4K",
+          "raw_group": "卫视",
+          "probed": true,
+          "ok": true,
+          "latency": 2.38,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "湖南卫视",
+          "raw_group": "卫视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 2.38,
           "code": 200,
           "tier": 0
         },
@@ -3973,17 +3907,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "广东卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -6704,7 +6627,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.36,
+          "latency": 0.41,
           "code": 200,
           "tier": 0
         },
@@ -7123,7 +7046,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.18,
           "code": 200,
           "tier": 0
         },
@@ -8334,6 +8257,17 @@
       "group": "4K8K",
       "lines": [
         {
+          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?b=200-4000",
+          "src": "ntv央视",
+          "raw_name": "CCTV-16 奥林匹克",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 3.36,
+          "code": 200,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=CCTV16",
           "src": "Kimentanm",
           "raw_name": "CCTV16",
@@ -8341,17 +8275,6 @@
           "probed": false,
           "ok": false,
           "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?b=200-4000",
-          "src": "ntv央视",
-          "raw_name": "CCTV-16 奥林匹克",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -8434,7 +8357,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -9991,13 +9914,24 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江钱江都市",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.5,
+          "code": 200,
+          "tier": 0
+        },
+        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
           "src": "老刘备",
           "raw_name": "浙江钱江都市",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.63,
           "code": 200,
           "tier": 0
         },
@@ -10008,7 +9942,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.66,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -10019,18 +9953,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.66,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江钱江都市",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.4,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -10041,7 +9964,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.53,
+          "latency": 1.56,
           "code": 200,
           "tier": 0
         }
@@ -10052,24 +9975,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-          "src": "老刘备",
-          "raw_name": "浙江经济生活",
-          "raw_group": "小地方",
-          "probed": true,
-          "ok": true,
-          "latency": 0.4,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江经济生活",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.55,
+          "latency": 0.62,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "src": "老刘备",
+          "raw_name": "浙江经济生活",
+          "raw_group": "小地方",
+          "probed": true,
+          "ok": true,
+          "latency": 0.63,
           "code": 200,
           "tier": 0
         },
@@ -10080,7 +10003,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.64,
           "code": 200,
           "tier": 0
         },
@@ -10091,7 +10014,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         },
@@ -10102,7 +10025,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.89,
           "code": 200,
           "tier": 0
         }
@@ -10119,7 +10042,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.46,
           "code": 200,
           "tier": 0
         }
@@ -10130,24 +10053,13 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江民生休闲",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.57,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
           "src": "老刘备",
           "raw_name": "浙江民生休闲",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.57,
           "code": 200,
           "tier": 0
         },
@@ -10158,7 +10070,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.65,
+          "latency": 0.68,
           "code": 200,
           "tier": 0
         },
@@ -10169,7 +10081,18 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.65,
+          "latency": 0.68,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江民生休闲",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.71,
           "code": 200,
           "tier": 0
         }
@@ -10180,35 +10103,13 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-          "src": "老刘备",
-          "raw_name": "浙江新闻",
-          "raw_group": "小地方",
-          "probed": true,
-          "ok": true,
-          "latency": 0.4,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-          "src": "iptvorg备用",
-          "raw_name": "浙江新闻",
-          "raw_group": "其他",
-          "probed": true,
-          "ok": true,
-          "latency": 0.6,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江新闻",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.65,
+          "latency": 0.54,
           "code": 200,
           "tier": 0
         },
@@ -10219,7 +10120,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.69,
+          "latency": 0.56,
           "code": 200,
           "tier": 0
         },
@@ -10230,7 +10131,29 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.75,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "src": "老刘备",
+          "raw_name": "浙江新闻",
+          "raw_group": "小地方",
+          "probed": true,
+          "ok": true,
+          "latency": 0.8,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江新闻",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.97,
           "code": 200,
           "tier": 0
         },
@@ -10241,7 +10164,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.24,
+          "latency": 1.13,
           "code": 200,
           "tier": 0
         }
@@ -10258,7 +10181,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.45,
           "code": 200,
           "tier": 0
         },
@@ -10269,7 +10192,7 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.45,
           "code": 200,
           "tier": 0
         },
@@ -10280,18 +10203,7 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 0.6,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-          "src": "老刘备",
-          "raw_name": "浙江少儿",
-          "raw_group": "IPV6-1",
-          "probed": true,
-          "ok": true,
-          "latency": 0.76,
+          "latency": 0.68,
           "code": 200,
           "tier": 0
         },
@@ -10302,7 +10214,18 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 0.76,
+          "latency": 0.7,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+          "src": "老刘备",
+          "raw_name": "浙江少儿",
+          "raw_group": "IPV6-1",
+          "probed": true,
+          "ok": true,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         },
@@ -10313,7 +10236,7 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 0.76,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         }
@@ -10330,7 +10253,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -10341,7 +10264,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         }
@@ -10352,90 +10275,35 @@
       "group": "国际频道",
       "lines": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "src": "老刘备",
-          "raw_name": "浙江国际",
-          "raw_group": "小地方",
-          "probed": true,
-          "ok": true,
-          "latency": 0.45,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江国际",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.45,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江国际",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.59,
+          "latency": 0.55,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
-          "src": "vbsky备用",
-          "raw_name": "浙江国际",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.6,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
           "src": "老刘备",
           "raw_name": "浙江国际",
-          "raw_group": "IPV6-1",
+          "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.68,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江国际",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.68,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "src": "iptvorg备用",
-          "raw_name": "浙江国际",
-          "raw_group": "其他",
-          "probed": true,
-          "ok": true,
-          "latency": 0.68,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-          "src": "iptvorg备用",
-          "raw_name": "浙江国际",
-          "raw_group": "其他",
-          "probed": true,
-          "ok": true,
-          "latency": 0.79,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -10446,9 +10314,64 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.71,
           "code": 200,
-          "tier": 1
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
+          "src": "vbsky备用",
+          "raw_name": "浙江国际",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.84,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江国际",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.86,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "src": "老刘备",
+          "raw_name": "浙江国际",
+          "raw_group": "IPV6-1",
+          "probed": true,
+          "ok": true,
+          "latency": 0.88,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江国际",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.88,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江国际",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.88,
+          "code": 200,
+          "tier": 0
         }
       ]
     },
@@ -10463,7 +10386,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.45,
+          "latency": 0.78,
           "code": 200,
           "tier": 0
         }
@@ -10474,24 +10397,13 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "武义新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 3.34,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
           "src": "老刘备",
           "raw_name": "武义新闻综合",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 3.4,
+          "latency": 3.83,
           "code": 200,
           "tier": 0
         },
@@ -10502,7 +10414,18 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.4,
+          "latency": 3.83,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "武义新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 3.85,
           "code": 200,
           "tier": 0
         }
@@ -10519,7 +10442,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 5.19,
+          "latency": 3.82,
           "code": 200,
           "tier": 0
         },
@@ -10530,7 +10453,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 5.19,
+          "latency": 3.82,
           "code": 200,
           "tier": 0
         }
@@ -10541,24 +10464,13 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "平湖民生休闲",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 3.99,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
           "src": "老刘备",
           "raw_name": "平湖民生休闲",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 4.84,
+          "latency": 4.66,
           "code": 200,
           "tier": 0
         },
@@ -10569,7 +10481,18 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.84,
+          "latency": 4.66,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "平湖民生休闲",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 5.71,
           "code": 200,
           "tier": 0
         }
@@ -10586,7 +10509,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 4.44,
+          "latency": 3.65,
           "code": 200,
           "tier": 0
         },
@@ -10596,9 +10519,9 @@
           "raw_name": "萧山新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 4.95,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -10614,7 +10537,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 2.72,
+          "latency": 1.71,
           "code": 200,
           "tier": 0
         }
@@ -10659,7 +10582,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 4.0,
+          "latency": 1.32,
           "code": 200,
           "tier": 0
         }
@@ -10676,7 +10599,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.22,
+          "latency": 1.38,
           "code": 200,
           "tier": 0
         }
@@ -10687,21 +10610,21 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
-          "src": "老刘备",
-          "raw_name": "余姚新闻综合",
-          "raw_group": "小地方",
-          "probed": true,
-          "ok": true,
-          "latency": 1.15,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
           "src": "iptvorg备用",
           "raw_name": "余姚新闻综合",
           "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 1.88,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "src": "老刘备",
+          "raw_name": "余姚新闻综合",
+          "raw_group": "小地方",
           "probed": true,
           "ok": true,
           "latency": 2.0,
@@ -10715,7 +10638,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.0,
+          "latency": 3.52,
           "code": 200,
           "tier": 0
         },
@@ -10726,7 +10649,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.63,
+          "latency": 3.53,
           "code": 200,
           "tier": 0
         }
@@ -10743,7 +10666,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 4.74,
+          "latency": 3.5,
           "code": 200,
           "tier": 0
         },
@@ -10754,7 +10677,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.74,
+          "latency": 3.5,
           "code": 200,
           "tier": 0
         },
@@ -10764,9 +10687,9 @@
           "raw_name": "余姚姚江文化",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 4.67,
+          "code": 200,
           "tier": 1
         },
         {
@@ -10775,9 +10698,9 @@
           "raw_name": "余姚姚江文化",
           "raw_group": "其他",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 4.67,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -10793,7 +10716,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 2.72,
           "code": 200,
           "tier": 0
         },
@@ -10804,7 +10727,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.16,
+          "latency": 3.23,
           "code": 200,
           "tier": 0
         },
@@ -10832,7 +10755,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.1,
+          "latency": 4.59,
           "code": 200,
           "tier": 0
         },
@@ -10843,7 +10766,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.1,
+          "latency": 4.59,
           "code": 200,
           "tier": 0
         },
@@ -10853,9 +10776,9 @@
           "raw_name": "诸暨新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 2.2,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -10871,7 +10794,7 @@
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.11,
+          "latency": 5.01,
           "code": 200,
           "tier": 0
         },
@@ -10882,7 +10805,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.11,
+          "latency": 5.01,
           "code": 200,
           "tier": 0
         }
@@ -10893,24 +10816,24 @@
       "group": "影视轮播",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
-          "src": "老刘备",
-          "raw_name": "上虞文化影院",
-          "raw_group": "小地方",
-          "probed": true,
-          "ok": true,
-          "latency": 2.06,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "上虞文化影院",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.09,
+          "latency": 1.13,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
+          "src": "老刘备",
+          "raw_name": "上虞文化影院",
+          "raw_group": "小地方",
+          "probed": true,
+          "ok": true,
+          "latency": 1.14,
           "code": 200,
           "tier": 0
         }
@@ -10921,24 +10844,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "上虞新商都",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.83,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed",
           "src": "老刘备",
           "raw_name": "上虞新商都",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 2.55,
+          "latency": 1.1,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "上虞新商都",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.1,
           "code": 200,
           "tier": 0
         }
@@ -10955,7 +10878,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.76,
+          "latency": 2.79,
           "code": 200,
           "tier": 0
         },
@@ -10994,24 +10917,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "兰溪新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.08,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
           "src": "老刘备",
           "raw_name": "兰溪新闻综合",
           "raw_group": "小地方",
           "probed": true,
           "ok": true,
-          "latency": 1.13,
+          "latency": 2.09,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "兰溪新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 2.09,
           "code": 200,
           "tier": 0
         }
@@ -11157,7 +11080,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.13,
+          "latency": 1.25,
           "code": 200,
           "tier": 0
         },
@@ -12148,7 +12071,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.99,
+          "latency": 1.18,
           "code": 200,
           "tier": 0
         },
@@ -12302,6 +12225,17 @@
           "tier": 1
         },
         {
+          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "src": "vbsky备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "卫视频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "宁夏卫视",
@@ -12314,17 +12248,6 @@
         },
         {
           "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-          "src": "vbsky备用",
-          "raw_name": "宁夏卫视",
-          "raw_group": "卫视频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "宁夏卫视",
           "raw_group": "卫视频道",
@@ -12664,7 +12587,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "山西卫视",
           "raw_group": "卫视频道",
@@ -12675,7 +12598,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "山西卫视",
           "raw_group": "卫视频道",
@@ -12869,17 +12792,6 @@
       "name": "西藏卫视",
       "group": "卫视",
       "lines": [
-        {
-          "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "西藏卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.87,
-          "code": 200,
-          "tier": 0
-        },
         {
           "url": "http://101.35.240.114:88/live.php?id=西藏卫视",
           "src": "Kimentanm",
@@ -13103,7 +13015,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         },
@@ -13208,7 +13120,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         },
@@ -13219,7 +13131,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         },
@@ -13230,7 +13142,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.1,
+          "latency": 0.4,
           "code": 200,
           "tier": 0
         },
@@ -13269,7 +13181,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.12,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         },
@@ -13280,7 +13192,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.3,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         },
@@ -13291,7 +13203,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.91,
+          "latency": 0.6,
           "code": 200,
           "tier": 0
         },
@@ -13910,17 +13822,6 @@
       "group": "卫视",
       "lines": [
         {
-          "url": "http://gmxw.7766.org:808/hls/40/index.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "安徽卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.78,
-          "code": 200,
-          "tier": 1
-        },
-        {
           "url": "http://101.35.240.114:88/live.php?id=安徽卫视",
           "src": "Kimentanm",
           "raw_name": "安徽卫视",
@@ -14148,7 +14049,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "四川卫视",
           "raw_group": "卫视频道",
@@ -14159,7 +14060,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "四川卫视",
           "raw_group": "卫视频道",
@@ -14366,7 +14267,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.79,
+          "latency": 1.55,
           "code": 200,
           "tier": 0
         },
@@ -14377,7 +14278,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 2.22,
+          "latency": 2.9,
           "code": 200,
           "tier": 0
         },
@@ -14388,7 +14289,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 2.23,
+          "latency": 2.92,
           "code": 200,
           "tier": 0
         },
@@ -14449,7 +14350,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.76,
+          "latency": 0.72,
           "code": 200,
           "tier": 0
         },
@@ -15141,7 +15042,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.11,
+          "latency": 1.35,
           "code": 200,
           "tier": 0
         },
@@ -15186,7 +15087,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.36,
           "code": 200,
           "tier": 0
         },
@@ -15197,7 +15098,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.36,
           "code": 200,
           "tier": 0
         }
@@ -15231,7 +15132,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.32,
           "code": 200,
           "tier": 0
         }
@@ -15248,7 +15149,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.92,
+          "latency": 2.84,
           "code": 200,
           "tier": 0
         },
@@ -15259,7 +15160,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 1.92,
+          "latency": 2.84,
           "code": 200,
           "tier": 0
         }
@@ -15276,7 +15177,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 1.75,
+          "latency": 1.53,
           "code": 200,
           "tier": 0
         },
@@ -15287,7 +15188,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 1.75,
+          "latency": 1.53,
           "code": 200,
           "tier": 0
         }
@@ -15304,7 +15205,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.42,
           "code": 200,
           "tier": 0
         },
@@ -15479,7 +15380,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.95,
+          "latency": 0.98,
           "code": 200,
           "tier": 0
         },
@@ -15694,7 +15595,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.69,
+          "latency": 0.77,
           "code": 200,
           "tier": 0
         }
@@ -15705,24 +15606,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江公共新闻",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.4,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江公共新闻",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.5,
+          "latency": 0.52,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江公共新闻",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.8,
           "code": 200,
           "tier": 0
         },
@@ -15733,7 +15634,7 @@
           "raw_group": "IPV6-1",
           "probed": true,
           "ok": true,
-          "latency": 0.6,
+          "latency": 0.97,
           "code": 200,
           "tier": 0
         },
@@ -15744,7 +15645,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.6,
+          "latency": 0.97,
           "code": 200,
           "tier": 0
         }
@@ -17137,7 +17038,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.11,
           "code": 200,
           "tier": 0
         },
@@ -17148,7 +17049,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.29,
+          "latency": 0.2,
           "code": 200,
           "tier": 0
         }
@@ -17165,7 +17066,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         },
@@ -17176,7 +17077,7 @@
           "raw_group": "央视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         }
@@ -17193,7 +17094,7 @@
           "raw_group": "央视IPV4",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         }
@@ -17272,7 +17173,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.8,
+          "latency": 1.29,
           "code": 200,
           "tier": 0
         },
@@ -17283,7 +17184,7 @@
           "raw_group": "4K8K频道",
           "probed": true,
           "ok": true,
-          "latency": 1.07,
+          "latency": 3.44,
           "code": 200,
           "tier": 0
         },
@@ -17294,7 +17195,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 1.07,
+          "latency": 3.44,
           "code": 200,
           "tier": 0
         }
@@ -17311,7 +17212,7 @@
           "raw_group": "4K8K频道",
           "probed": true,
           "ok": true,
-          "latency": 2.09,
+          "latency": 0.81,
           "code": 200,
           "tier": 0
         }
@@ -18025,7 +17926,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": true,
-          "latency": 3.31,
+          "latency": 2.57,
           "code": 200,
           "tier": 0
         }
@@ -18042,7 +17943,7 @@
           "raw_group": "历年春晚",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 0.25,
           "code": 200,
           "tier": 0
         }
@@ -20195,7 +20096,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.35,
+          "latency": 0.3,
           "code": 200,
           "tier": 0
         }
@@ -20212,7 +20113,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.27,
           "code": 200,
           "tier": 0
         }
@@ -20229,7 +20130,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.35,
+          "latency": 0.34,
           "code": 200,
           "tier": 0
         }
@@ -20263,7 +20164,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.9,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         },
@@ -20274,7 +20175,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.9,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         }
@@ -20291,7 +20192,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.83,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -20302,7 +20203,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.83,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         }
@@ -20319,7 +20220,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.41,
+          "latency": 0.81,
           "code": 200,
           "tier": 0
         },
@@ -20330,7 +20231,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.41,
+          "latency": 0.81,
           "code": 200,
           "tier": 0
         }
@@ -20347,7 +20248,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.93,
           "code": 200,
           "tier": 0
         }
@@ -20364,7 +20265,7 @@
           "raw_group": "江苏",
           "probed": true,
           "ok": true,
-          "latency": 1.03,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         },
@@ -20375,7 +20276,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.03,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         }
@@ -20392,7 +20293,7 @@
           "raw_group": "福建",
           "probed": true,
           "ok": true,
-          "latency": 1.41,
+          "latency": 1.34,
           "code": 200,
           "tier": 0
         }
@@ -20426,7 +20327,7 @@
           "raw_group": "青海",
           "probed": true,
           "ok": true,
-          "latency": 1.29,
+          "latency": 1.46,
           "code": 200,
           "tier": 0
         }
@@ -20511,7 +20412,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 1.3,
+          "latency": 1.29,
           "code": 200,
           "tier": 0
         }
@@ -20528,7 +20429,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 1.34,
+          "latency": 1.26,
           "code": 200,
           "tier": 0
         }
@@ -20545,7 +20446,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.46,
+          "latency": 0.32,
           "code": 200,
           "tier": 0
         }
@@ -20562,7 +20463,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.14,
+          "latency": 0.49,
           "code": 200,
           "tier": 0
         }
@@ -20579,7 +20480,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.27,
           "code": 200,
           "tier": 0
         }
@@ -20596,7 +20497,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.25,
           "code": 200,
           "tier": 0
         }
@@ -20613,7 +20514,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.21,
           "code": 200,
           "tier": 0
         }
@@ -20630,7 +20531,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.21,
+          "latency": 0.24,
           "code": 200,
           "tier": 0
         }
@@ -20647,7 +20548,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.17,
           "code": 200,
           "tier": 0
         }
@@ -20664,7 +20565,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.13,
+          "latency": 0.17,
           "code": 200,
           "tier": 0
         }
@@ -20681,7 +20582,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.55,
+          "latency": 0.61,
           "code": 200,
           "tier": 0
         }
@@ -20698,7 +20599,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.29,
           "code": 200,
           "tier": 0
         }
@@ -20715,7 +20616,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.4,
           "code": 200,
           "tier": 0
         }
@@ -20732,7 +20633,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.25,
+          "latency": 0.24,
           "code": 200,
           "tier": 0
         }
@@ -20749,7 +20650,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.09,
+          "latency": 0.1,
           "code": 200,
           "tier": 0
         }
@@ -20766,7 +20667,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.12,
           "code": 200,
           "tier": 0
         }
@@ -20783,7 +20684,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.38,
+          "latency": 0.31,
           "code": 200,
           "tier": 0
         }
@@ -20800,7 +20701,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.45,
+          "latency": 0.44,
           "code": 200,
           "tier": 0
         }
@@ -20817,7 +20718,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.49,
           "code": 200,
           "tier": 0
         }
@@ -20834,7 +20735,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.17,
           "code": 200,
           "tier": 0
         }
@@ -20851,7 +20752,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.34,
+          "latency": 0.25,
           "code": 200,
           "tier": 0
         }
@@ -20885,7 +20786,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.09,
+          "latency": 0.11,
           "code": 200,
           "tier": 0
         }
@@ -20902,7 +20803,7 @@
           "raw_group": "娱乐时尚",
           "probed": true,
           "ok": true,
-          "latency": 0.07,
+          "latency": 0.06,
           "code": 200,
           "tier": 0
         }
@@ -20919,7 +20820,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.42,
           "code": 200,
           "tier": 0
         }
@@ -20936,7 +20837,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.31,
+          "latency": 0.37,
           "code": 200,
           "tier": 0
         }
@@ -20970,7 +20871,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.45,
           "code": 200,
           "tier": 0
         }
@@ -20987,7 +20888,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.27,
           "code": 200,
           "tier": 0
         }
@@ -21004,7 +20905,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.13,
           "code": 200,
           "tier": 0
         }
@@ -21021,7 +20922,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 1.15,
+          "latency": 1.13,
           "code": 200,
           "tier": 0
         }
@@ -21038,7 +20939,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.28,
+          "latency": 0.09,
           "code": 200,
           "tier": 0
         }
@@ -21055,7 +20956,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.7,
           "code": 200,
           "tier": 0
         }
@@ -21072,7 +20973,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.14,
+          "latency": 0.27,
           "code": 200,
           "tier": 0
         }
@@ -21089,7 +20990,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.23,
           "code": 200,
           "tier": 0
         }
@@ -21106,7 +21007,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         }
@@ -21123,7 +21024,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.12,
+          "latency": 0.22,
           "code": 200,
           "tier": 0
         }
@@ -21140,7 +21041,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         }
@@ -21157,7 +21058,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.39,
           "code": 200,
           "tier": 0
         }
@@ -21174,7 +21075,7 @@
           "raw_group": "韩国",
           "probed": true,
           "ok": true,
-          "latency": 0.68,
+          "latency": 0.4,
           "code": 200,
           "tier": 0
         }
@@ -21599,7 +21500,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.25,
+          "latency": 0.22,
           "code": 200,
           "tier": 0
         }
@@ -21633,7 +21534,7 @@
           "raw_group": "体育",
           "probed": true,
           "ok": true,
-          "latency": 0.2,
+          "latency": 0.16,
           "code": 200,
           "tier": 0
         }
@@ -21650,7 +21551,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.42,
+          "latency": 0.23,
           "code": 200,
           "tier": 0
         }
@@ -21667,7 +21568,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.33,
+          "latency": 0.3,
           "code": 200,
           "tier": 0
         }
@@ -21684,7 +21585,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 1.47,
+          "latency": 1.9,
           "code": 200,
           "tier": 0
         }
@@ -21701,7 +21602,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.15,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         }
@@ -21718,7 +21619,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.34,
+          "latency": 0.15,
           "code": 200,
           "tier": 0
         }
@@ -21752,7 +21653,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.22,
           "code": 200,
           "tier": 0
         }
@@ -21769,7 +21670,7 @@
           "raw_group": "国际",
           "probed": true,
           "ok": true,
-          "latency": 0.25,
+          "latency": 0.22,
           "code": 200,
           "tier": 0
         }
@@ -21786,7 +21687,7 @@
           "raw_group": "少儿",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.38,
           "code": 200,
           "tier": 0
         }
@@ -21820,7 +21721,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.23,
+          "latency": 0.2,
           "code": 200,
           "tier": 0
         }
@@ -21837,7 +21738,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.18,
+          "latency": 0.21,
           "code": 200,
           "tier": 0
         }
@@ -21854,7 +21755,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.24,
+          "latency": 0.29,
           "code": 200,
           "tier": 0
         }
@@ -21871,7 +21772,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.26,
+          "latency": 0.23,
           "code": 200,
           "tier": 0
         }
@@ -21956,7 +21857,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.3,
+          "latency": 0.26,
           "code": 200,
           "tier": 0
         }
@@ -21973,7 +21874,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.35,
+          "latency": 0.28,
           "code": 200,
           "tier": 0
         }
@@ -21990,7 +21891,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.27,
+          "latency": 0.28,
           "code": 200,
           "tier": 0
         }
@@ -22007,7 +21908,7 @@
           "raw_group": "影视",
           "probed": true,
           "ok": true,
-          "latency": 0.29,
+          "latency": 0.3,
           "code": 200,
           "tier": 0
         }
@@ -22075,7 +21976,7 @@
           "raw_group": "文旅",
           "probed": true,
           "ok": true,
-          "latency": 0.19,
+          "latency": 0.23,
           "code": 200,
           "tier": 0
         }
@@ -22222,7 +22123,7 @@
       "group": "央视",
       "lines": [
         {
-          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV第一剧场",
           "raw_group": "央视频道",
@@ -22233,7 +22134,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV第一剧场",
           "raw_group": "央视频道",
@@ -22290,7 +22191,7 @@
           "raw_group": "卫视频道",
           "probed": true,
           "ok": true,
-          "latency": 0.7,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         },
@@ -22318,7 +22219,7 @@
           "raw_group": "电影频道",
           "probed": true,
           "ok": true,
-          "latency": 1.11,
+          "latency": 2.59,
           "code": 200,
           "tier": 0
         }
@@ -22419,9 +22320,9 @@
           "raw_name": "南宁影视娱乐",
           "raw_group": "电影频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 4.44,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -22873,7 +22774,7 @@
           "raw_group": "电影频道",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 0.69,
           "code": 200,
           "tier": 0
         },
@@ -22884,7 +22785,7 @@
           "raw_group": "电影频道",
           "probed": true,
           "ok": true,
-          "latency": 0.69,
+          "latency": 0.77,
           "code": 200,
           "tier": 0
         },
@@ -22895,9 +22796,9 @@
           "raw_group": "电影频道",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.9,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -23473,7 +23374,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.55,
+          "latency": 0.99,
           "code": 200,
           "tier": 0
         },
@@ -23484,7 +23385,7 @@
           "raw_group": "数字频道",
           "probed": true,
           "ok": true,
-          "latency": 1.87,
+          "latency": 1.25,
           "code": 200,
           "tier": 0
         }
@@ -23501,7 +23402,7 @@
           "raw_group": "数字频道",
           "probed": true,
           "ok": true,
-          "latency": 1.23,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         }
@@ -23558,6 +23459,23 @@
         }
       ]
     },
+    "海绵宝宝": {
+      "name": "海绵宝宝",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://live.metshop.top/douyu/3949681",
+          "src": "vbsky备用",
+          "raw_name": "海绵宝宝",
+          "raw_group": "儿童频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
     "灌篮高手": {
       "name": "灌篮高手",
       "group": "其他",
@@ -23603,7 +23521,7 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 0.86,
+          "latency": 0.61,
           "code": 200,
           "tier": 0
         }
@@ -23620,7 +23538,7 @@
           "raw_group": "儿童频道",
           "probed": true,
           "ok": true,
-          "latency": 1.16,
+          "latency": 1.22,
           "code": 200,
           "tier": 0
         }
@@ -23637,7 +23555,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.59,
+          "latency": 2.45,
           "code": 200,
           "tier": 0
         }
@@ -23671,7 +23589,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.73,
           "code": 200,
           "tier": 1
         }
@@ -23688,7 +23606,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.19,
+          "latency": 1.3,
           "code": 200,
           "tier": 0
         }
@@ -23704,10 +23622,10 @@
           "raw_name": "乐至综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": true,
-          "latency": 0.49,
-          "code": 200,
-          "tier": 0
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -23722,7 +23640,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.48,
+          "latency": 1.33,
           "code": 200,
           "tier": 0
         }
@@ -23767,24 +23685,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
-          "src": "vbsky备用",
-          "raw_name": "云和新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.67,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "云和新闻综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.71,
+          "latency": 1.15,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
+          "src": "vbsky备用",
+          "raw_name": "云和新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.2,
           "code": 200,
           "tier": 0
         }
@@ -23795,24 +23713,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
-          "src": "vbsky备用",
-          "raw_name": "云霄综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.11,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,",
           "src": "vbsky备用",
           "raw_name": "云霄综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.19,
+          "latency": 0.71,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
+          "src": "vbsky备用",
+          "raw_name": "云霄综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.71,
           "code": 200,
           "tier": 0
         },
@@ -23823,7 +23741,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.31,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -23834,7 +23752,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.95,
+          "latency": 2.33,
           "code": 200,
           "tier": 0
         }
@@ -23851,7 +23769,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.34,
+          "latency": 2.42,
           "code": 200,
           "tier": 0
         }
@@ -23879,7 +23797,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.07,
+          "latency": 2.09,
           "code": 200,
           "tier": 1
         },
@@ -23907,7 +23825,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.06,
+          "latency": 1.68,
           "code": 200,
           "tier": 0
         }
@@ -23924,23 +23842,23 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.84,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
-          "src": "vbsky备用",
-          "raw_name": "余姚综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.15,
+          "latency": 0.63,
           "code": 200,
           "tier": 0
         },
         {
           "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "余姚综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.88,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
           "src": "vbsky备用",
           "raw_name": "余姚综合",
           "raw_group": "地方频道",
@@ -23963,7 +23881,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.73,
+          "latency": 0.56,
           "code": 200,
           "tier": 0
         },
@@ -23974,7 +23892,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.22,
+          "latency": 1.38,
           "code": 200,
           "tier": 0
         }
@@ -23985,24 +23903,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "余杭综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.71,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
           "src": "vbsky备用",
           "raw_name": "余杭综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.0,
+          "latency": 1.32,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "余杭综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.36,
           "code": 200,
           "tier": 0
         }
@@ -24019,7 +23937,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.26,
+          "latency": 1.13,
           "code": 200,
           "tier": 0
         },
@@ -24030,7 +23948,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.26,
+          "latency": 1.13,
           "code": 200,
           "tier": 0
         }
@@ -24047,9 +23965,9 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.84,
+          "latency": 1.87,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -24098,7 +24016,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.07,
+          "latency": 1.04,
           "code": 200,
           "tier": 1
         },
@@ -24126,7 +24044,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.03,
+          "latency": 0.71,
           "code": 200,
           "tier": 1
         }
@@ -24143,7 +24061,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.15,
+          "latency": 2.01,
           "code": 200,
           "tier": 0
         }
@@ -24159,9 +24077,9 @@
           "raw_name": "古县综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": true,
-          "latency": 1.74,
-          "code": 200,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
           "tier": 1
         }
       ]
@@ -24194,7 +24112,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.37,
+          "latency": 2.91,
           "code": 200,
           "tier": 0
         }
@@ -24228,7 +24146,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.38,
+          "latency": 2.28,
           "code": 200,
           "tier": 0
         }
@@ -24245,7 +24163,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.23,
+          "latency": 0.8,
           "code": 200,
           "tier": 0
         },
@@ -24256,7 +24174,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.45,
+          "latency": 2.35,
           "code": 200,
           "tier": 0
         }
@@ -24273,7 +24191,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.57,
+          "latency": 0.92,
           "code": 200,
           "tier": 0
         }
@@ -24290,7 +24208,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.58,
+          "latency": 0.66,
           "code": 200,
           "tier": 0
         },
@@ -24318,7 +24236,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.45,
+          "latency": 5.49,
           "code": 200,
           "tier": 0
         }
@@ -24329,24 +24247,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0",
-          "src": "vbsky备用",
-          "raw_name": "太谷新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.01,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
           "src": "vbsky备用",
           "raw_name": "太谷新闻综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.03,
+          "latency": 1.39,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0",
+          "src": "vbsky备用",
+          "raw_name": "太谷新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 3.07,
           "code": 200,
           "tier": 0
         }
@@ -24380,7 +24298,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 2.72,
           "code": 200,
           "tier": 0
         },
@@ -24391,7 +24309,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.77,
+          "latency": 4.68,
           "code": 200,
           "tier": 0
         }
@@ -24425,7 +24343,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.7,
+          "latency": 0.75,
           "code": 200,
           "tier": 0
         }
@@ -24470,24 +24388,13 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "广安公共",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.77,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
           "src": "vbsky备用",
           "raw_name": "广安公共",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.8,
+          "latency": 1.27,
           "code": 200,
           "tier": 0
         },
@@ -24498,9 +24405,20 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.83,
+          "latency": 1.46,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "广安公共",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -24515,7 +24433,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.59,
+          "latency": 0.75,
           "code": 200,
           "tier": 0
         }
@@ -24526,24 +24444,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
+          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
           "src": "vbsky备用",
           "raw_name": "广州综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.84,
+          "latency": 1.14,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
+          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
           "src": "vbsky备用",
           "raw_name": "广州综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.09,
+          "latency": 1.45,
           "code": 200,
           "tier": 0
         },
@@ -24554,18 +24472,29 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 2.63,
+          "latency": 1.45,
           "code": 200,
           "tier": 0
         },
         {
-          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
+          "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
           "src": "vbsky备用",
           "raw_name": "广州综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.0,
+          "latency": 1.59,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
+          "src": "vbsky备用",
+          "raw_name": "广州综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 2.23,
           "code": 200,
           "tier": 0
         }
@@ -24582,7 +24511,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.14,
+          "latency": 6.33,
           "code": 200,
           "tier": 0
         }
@@ -24599,7 +24528,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.54,
+          "latency": 1.21,
           "code": 200,
           "tier": 0
         }
@@ -24616,7 +24545,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.49,
+          "latency": 1.4,
           "code": 200,
           "tier": 0
         }
@@ -24627,26 +24556,26 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
-          "src": "vbsky备用",
-          "raw_name": "庆元综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.15,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "庆元综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.51,
+          "latency": 1.39,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+          "src": "vbsky备用",
+          "raw_name": "庆元综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -24661,7 +24590,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.14,
+          "latency": 1.23,
           "code": 200,
           "tier": 0
         }
@@ -24672,24 +24601,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
-          "src": "vbsky备用",
-          "raw_name": "开化国家公园",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.78,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed",
           "src": "vbsky备用",
           "raw_name": "开化国家公园",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.63,
+          "latency": 0.93,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+          "src": "vbsky备用",
+          "raw_name": "开化国家公园",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.94,
           "code": 200,
           "tier": 0
         },
@@ -24700,7 +24629,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.69,
+          "latency": 1.75,
           "code": 200,
           "tier": 0
         },
@@ -24711,7 +24640,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.77,
+          "latency": 2.29,
           "code": 200,
           "tier": 0
         }
@@ -24728,7 +24657,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
+          "latency": 1.44,
           "code": 200,
           "tier": 0
         }
@@ -24745,7 +24674,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.03,
+          "latency": 0.68,
           "code": 200,
           "tier": 0
         }
@@ -24762,7 +24691,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.95,
+          "latency": 1.38,
           "code": 200,
           "tier": 0
         }
@@ -24778,9 +24707,9 @@
           "raw_name": "怀仁综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": true,
-          "latency": 1.38,
-          "code": 200,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
           "tier": 1
         }
       ]
@@ -24796,7 +24725,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.88,
+          "latency": 0.86,
           "code": 200,
           "tier": 0
         },
@@ -24807,7 +24736,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.92,
+          "latency": 0.93,
           "code": 200,
           "tier": 0
         }
@@ -24824,7 +24753,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.48,
+          "latency": 0.64,
           "code": 200,
           "tier": 0
         }
@@ -24835,24 +24764,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
-          "src": "vbsky备用",
-          "raw_name": "文成综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.39,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?",
           "src": "vbsky备用",
           "raw_name": "文成综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.41,
+          "latency": 0.51,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
+          "src": "vbsky备用",
+          "raw_name": "文成综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.7,
           "code": 200,
           "tier": 0
         }
@@ -24869,7 +24798,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.63,
+          "latency": 0.88,
           "code": 200,
           "tier": 0
         }
@@ -24886,7 +24815,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.2,
+          "latency": 0.66,
           "code": 200,
           "tier": 0
         }
@@ -24920,7 +24849,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.94,
+          "latency": 0.97,
           "code": 200,
           "tier": 0
         }
@@ -24976,7 +24905,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.91,
+          "latency": 7.45,
           "code": 200,
           "tier": 0
         }
@@ -25021,7 +24950,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.77,
+          "latency": 0.74,
           "code": 200,
           "tier": 0
         }
@@ -25038,7 +24967,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.31,
+          "latency": 1.18,
           "code": 200,
           "tier": 0
         },
@@ -25048,9 +24977,9 @@
           "raw_name": "普陀电视台",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 0.83,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -25083,7 +25012,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 0.91,
           "code": 200,
           "tier": 0
         }
@@ -25094,24 +25023,24 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "松潘新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 1.09,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
           "src": "vbsky备用",
           "raw_name": "松潘新闻综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.63,
+          "latency": 1.04,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "松潘新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.07,
           "code": 200,
           "tier": 0
         }
@@ -25128,7 +25057,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 6.15,
           "code": 200,
           "tier": 0
         },
@@ -25139,7 +25068,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.59,
+          "latency": 6.16,
           "code": 200,
           "tier": 0
         }
@@ -25156,7 +25085,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.48,
+          "latency": 1.27,
           "code": 200,
           "tier": 0
         }
@@ -25173,7 +25102,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.87,
+          "latency": 1.76,
           "code": 200,
           "tier": 0
         }
@@ -25190,7 +25119,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.46,
+          "latency": 5.98,
           "code": 200,
           "tier": 0
         }
@@ -25224,7 +25153,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.82,
+          "latency": 1.46,
           "code": 200,
           "tier": 0
         }
@@ -25241,7 +25170,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.86,
+          "latency": 0.81,
           "code": 200,
           "tier": 0
         }
@@ -25258,7 +25187,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.26,
+          "latency": 2.47,
           "code": 200,
           "tier": 0
         }
@@ -25275,7 +25204,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.68,
+          "latency": 2.02,
           "code": 200,
           "tier": 0
         }
@@ -25292,7 +25221,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.27,
+          "latency": 1.34,
           "code": 200,
           "tier": 0
         }
@@ -25309,7 +25238,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.75,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         }
@@ -25325,13 +25254,13 @@
           "raw_name": "泸县新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 3.29,
+          "code": 200,
           "tier": 1
         },
         {
-          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+          "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
           "src": "vbsky备用",
           "raw_name": "泸县新闻综合",
           "raw_group": "地方频道",
@@ -25342,7 +25271,7 @@
           "tier": 2
         },
         {
-          "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
+          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
           "src": "vbsky备用",
           "raw_name": "泸县新闻综合",
           "raw_group": "地方频道",
@@ -25370,24 +25299,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
-          "src": "vbsky备用",
-          "raw_name": "洞头综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 3.36,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "洞头综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.39,
+          "latency": 5.18,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
+          "src": "vbsky备用",
+          "raw_name": "洞头综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 5.19,
           "code": 200,
           "tier": 0
         }
@@ -25404,7 +25333,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.39,
+          "latency": 4.46,
           "code": 200,
           "tier": 0
         }
@@ -25421,7 +25350,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.59,
+          "latency": 0.52,
           "code": 200,
           "tier": 0
         }
@@ -25438,7 +25367,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.63,
+          "latency": 0.46,
           "code": 200,
           "tier": 0
         },
@@ -25449,7 +25378,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.69,
+          "latency": 0.77,
           "code": 200,
           "tier": 0
         }
@@ -25466,7 +25395,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.69,
+          "latency": 0.71,
           "code": 200,
           "tier": 0
         }
@@ -25477,24 +25406,24 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
-          "src": "vbsky备用",
-          "raw_name": "浙江数码时代",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.52,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江数码时代",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.53,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
+          "src": "vbsky备用",
+          "raw_name": "浙江数码时代",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.62,
           "code": 200,
           "tier": 0
         }
@@ -25511,7 +25440,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
+          "latency": 0.54,
           "code": 200,
           "tier": 0
         },
@@ -25522,29 +25451,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江民生",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.59,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
-          "src": "vbsky备用",
-          "raw_name": "浙江民生",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.64,
+          "latency": 0.57,
           "code": 200,
           "tier": 0
         },
@@ -25555,7 +25462,29 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.65,
+          "latency": 0.68,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江民生",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.72,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+          "src": "vbsky备用",
+          "raw_name": "浙江民生",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.86,
           "code": 200,
           "tier": 0
         }
@@ -25572,7 +25501,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.47,
+          "latency": 0.87,
           "code": 200,
           "tier": 0
         }
@@ -25589,18 +25518,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.4,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江经济",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.54,
+          "latency": 0.63,
           "code": 200,
           "tier": 0
         },
@@ -25611,7 +25529,18 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.61,
+          "latency": 0.68,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江经济",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -25622,7 +25551,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.89,
           "code": 200,
           "tier": 0
         }
@@ -25639,7 +25568,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.62,
+          "latency": 0.52,
           "code": 200,
           "tier": 0
         },
@@ -25650,7 +25579,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.89,
           "code": 200,
           "tier": 0
         }
@@ -25667,7 +25596,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.13,
+          "latency": 4.24,
           "code": 200,
           "tier": 0
         }
@@ -25684,7 +25613,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.66,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         },
@@ -25695,7 +25624,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.68,
+          "latency": 0.8,
           "code": 200,
           "tier": 0
         },
@@ -25706,7 +25635,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.16,
+          "latency": 3.48,
           "code": 200,
           "tier": 0
         }
@@ -25723,7 +25652,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.72,
+          "latency": 0.57,
           "code": 200,
           "tier": 0
         }
@@ -25740,7 +25669,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.78,
+          "latency": 0.75,
           "code": 200,
           "tier": 0
         }
@@ -25756,9 +25685,9 @@
           "raw_name": "湖州公共民生",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 0.94,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -25773,9 +25702,9 @@
           "raw_name": "湖州文化娱乐",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 0.87,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -25790,9 +25719,9 @@
           "raw_name": "湖州新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 0.86,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -25808,7 +25737,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.67,
+          "latency": 1.27,
           "code": 200,
           "tier": 0
         }
@@ -25825,7 +25754,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.51,
+          "latency": 4.11,
           "code": 200,
           "tier": 0
         }
@@ -25842,7 +25771,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.48,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         }
@@ -25893,7 +25822,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.86,
+          "latency": 0.65,
           "code": 200,
           "tier": 0
         }
@@ -25910,7 +25839,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.54,
+          "latency": 1.03,
           "code": 200,
           "tier": 1
         }
@@ -25927,7 +25856,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.52,
+          "latency": 0.9,
           "code": 200,
           "tier": 0
         }
@@ -25955,28 +25884,6 @@
       "group": "其他",
       "lines": [
         {
-          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-          "src": "vbsky备用",
-          "raw_name": "福建旅游",
-          "raw_group": "地方频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-          "src": "vbsky备用",
-          "raw_name": "福建旅游",
-          "raw_group": "地方频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
           "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "福建旅游",
@@ -25988,7 +25895,29 @@
           "tier": 1
         },
         {
+          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "src": "vbsky备用",
+          "raw_name": "福建旅游",
+          "raw_group": "地方频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "src": "vbsky备用",
+          "raw_name": "福建旅游",
+          "raw_group": "地方频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "福建旅游",
           "raw_group": "地方频道",
@@ -26045,7 +25974,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.36,
+          "latency": 2.4,
           "code": 200,
           "tier": 0
         }
@@ -26062,7 +25991,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.31,
+          "latency": 2.25,
           "code": 200,
           "tier": 0
         },
@@ -26073,7 +26002,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.31,
+          "latency": 2.34,
           "code": 200,
           "tier": 0
         }
@@ -26090,7 +26019,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.97,
+          "latency": 0.92,
           "code": 200,
           "tier": 0
         }
@@ -26106,9 +26035,9 @@
           "raw_name": "苍南新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 2.43,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -26124,7 +26053,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.05,
+          "latency": 2.42,
           "code": 200,
           "tier": 0
         }
@@ -26141,7 +26070,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.22,
+          "latency": 1.45,
           "code": 200,
           "tier": 0
         }
@@ -26197,7 +26126,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.21,
+          "latency": 1.19,
           "code": 200,
           "tier": 0
         }
@@ -26214,18 +26143,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.35,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "萧山生活",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.02,
+          "latency": 1.39,
           "code": 200,
           "tier": 0
         },
@@ -26236,7 +26154,18 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.72,
+          "latency": 1.71,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "萧山生活",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.84,
           "code": 200,
           "tier": 0
         },
@@ -26246,9 +26175,9 @@
           "raw_name": "萧山生活",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 4.49,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -26264,7 +26193,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.22,
+          "latency": 1.4,
           "code": 200,
           "tier": 0
         }
@@ -26281,7 +26210,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.23,
+          "latency": 0.81,
           "code": 200,
           "tier": 0
         }
@@ -26298,7 +26227,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 0.99,
           "code": 200,
           "tier": 0
         }
@@ -26315,7 +26244,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.07,
+          "latency": 0.58,
           "code": 200,
           "tier": 0
         }
@@ -26332,7 +26261,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.3,
+          "latency": 0.25,
           "code": 200,
           "tier": 0
         }
@@ -26349,7 +26278,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.12,
+          "latency": 0.97,
           "code": 200,
           "tier": 0
         }
@@ -26366,7 +26295,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.04,
+          "latency": 0.48,
           "code": 200,
           "tier": 0
         }
@@ -26383,7 +26312,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.85,
           "code": 200,
           "tier": 0
         }
@@ -26394,24 +26323,13 @@
       "group": "其他",
       "lines": [
         {
-          "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "邢台综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.54,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
           "src": "vbsky备用",
           "raw_name": "邢台综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.87,
+          "latency": 0.75,
           "code": 200,
           "tier": 0
         }
@@ -26428,7 +26346,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.68,
           "code": 200,
           "tier": 0
         }
@@ -26445,7 +26363,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.7,
           "code": 200,
           "tier": 0
         }
@@ -26479,7 +26397,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 2.02,
+          "latency": 0.93,
           "code": 200,
           "tier": 0
         }
@@ -26490,26 +26408,26 @@
       "group": "地方",
       "lines": [
         {
-          "url": "http://139.203.180.9:90/live/zhxw.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "金川新闻综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.81,
-          "code": 200,
-          "tier": 0
-        },
-        {
           "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
           "src": "vbsky备用",
           "raw_name": "金川新闻综合",
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.92,
+          "latency": 0.88,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "金川新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -26523,10 +26441,10 @@
           "raw_name": "铜梁综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": true,
-          "latency": 3.74,
+          "ok": false,
+          "latency": 8.0,
           "code": 200,
-          "tier": 0
+          "tier": 1
         }
       ]
     },
@@ -26540,9 +26458,9 @@
           "raw_name": "镇江二套社会民生",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 1.09,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -26558,26 +26476,9 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.26,
+          "latency": 1.32,
           "code": 200,
           "tier": 1
-        }
-      ]
-    },
-    "长子综合": {
-      "name": "长子综合",
-      "group": "其他",
-      "lines": [
-        {
-          "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
-          "src": "vbsky备用",
-          "raw_name": "长子综合",
-          "raw_group": "地方频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.12,
-          "code": 200,
-          "tier": 0
         }
       ]
     },
@@ -26592,7 +26493,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.0,
+          "latency": 0.92,
           "code": 200,
           "tier": 0
         }
@@ -26609,7 +26510,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 4.32,
+          "latency": 3.47,
           "code": 200,
           "tier": 0
         }
@@ -26626,7 +26527,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.72,
+          "latency": 0.62,
           "code": 200,
           "tier": 0
         }
@@ -26643,7 +26544,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.72,
+          "latency": 0.65,
           "code": 200,
           "tier": 0
         }
@@ -26660,7 +26561,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 3.23,
+          "latency": 0.57,
           "code": 200,
           "tier": 0
         }
@@ -26677,7 +26578,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 0.96,
+          "latency": 0.48,
           "code": 200,
           "tier": 0
         },
@@ -26687,9 +26588,9 @@
           "raw_name": "龙游新闻综合",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 0.73,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -26705,7 +26606,7 @@
           "raw_group": "地方频道",
           "probed": true,
           "ok": true,
-          "latency": 1.6,
+          "latency": 1.11,
           "code": 200,
           "tier": 0
         },
@@ -26715,9 +26616,9 @@
           "raw_name": "龙游生活娱乐",
           "raw_group": "地方频道",
           "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
+          "ok": true,
+          "latency": 2.22,
+          "code": 200,
           "tier": 1
         }
       ]
@@ -26733,7 +26634,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 1.13,
+          "latency": 0.89,
           "code": 200,
           "tier": 0
         }
@@ -26750,18 +26651,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.45,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "之江纪录",
-          "raw_group": "纪录频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.94,
+          "latency": 0.78,
           "code": 200,
           "tier": 0
         },
@@ -26772,7 +26662,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 1.06,
+          "latency": 1.07,
           "code": 200,
           "tier": 0
         },
@@ -26783,7 +26673,18 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.06,
+          "latency": 1.07,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "之江纪录",
+          "raw_group": "纪录频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.08,
           "code": 200,
           "tier": 0
         }
@@ -26800,7 +26701,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.96,
+          "latency": 0.94,
           "code": 200,
           "tier": 0
         }
@@ -26834,7 +26735,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.76,
+          "latency": 0.91,
           "code": 200,
           "tier": 0
         }
@@ -26851,7 +26752,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.55,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         }
@@ -26868,7 +26769,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 1.01,
+          "latency": 0.84,
           "code": 200,
           "tier": 0
         }
@@ -26885,7 +26786,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.51,
+          "latency": 3.53,
           "code": 200,
           "tier": 0
         }
@@ -26902,7 +26803,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 1.37,
           "code": 200,
           "tier": 0
         }
@@ -26919,7 +26820,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.92,
+          "latency": 1.06,
           "code": 200,
           "tier": 0
         }
@@ -26936,7 +26837,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.93,
+          "latency": 1.58,
           "code": 200,
           "tier": 0
         }
@@ -26953,7 +26854,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.74,
+          "latency": 0.62,
           "code": 200,
           "tier": 0
         }
@@ -26970,7 +26871,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.81,
+          "latency": 0.74,
           "code": 200,
           "tier": 0
         }
@@ -26987,7 +26888,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.91,
           "code": 200,
           "tier": 0
         }
@@ -27004,7 +26905,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.7,
           "code": 200,
           "tier": 0
         }
@@ -27021,7 +26922,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.62,
+          "latency": 0.88,
           "code": 200,
           "tier": 0
         }
@@ -27038,7 +26939,7 @@
           "raw_group": "纪录频道",
           "probed": true,
           "ok": true,
-          "latency": 0.57,
+          "latency": 0.8,
           "code": 200,
           "tier": 0
         }
@@ -27078,6 +26979,23 @@
         }
       ]
     },
+    "AMC音乐": {
+      "name": "AMC音乐",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://AMChls.wns.live/hls/stream.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "AMC音乐",
+          "raw_group": "音乐频道",
+          "probed": true,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 2
+        }
+      ]
+    },
     "音乐欣赏": {
       "name": "音乐欣赏",
       "group": "其他",
@@ -27089,7 +27007,7 @@
           "raw_group": "音乐频道",
           "probed": true,
           "ok": true,
-          "latency": 0.34,
+          "latency": 0.33,
           "code": 200,
           "tier": 0
         }
@@ -27384,14 +27302,14 @@
         }
       ]
     },
-    "2026-12-2412:08:52": {
-      "name": "2026-12-24 12:08:52",
+    "2026-12-2512:08:41": {
+      "name": "2026-12-25 12:08:41",
       "group": "其他",
       "lines": [
         {
           "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
           "src": "vbsky备用",
-          "raw_name": "2026-12-24 12:08:52",
+          "raw_name": "2026-12-25 12:08:41",
           "raw_group": "更新时间",
           "probed": false,
           "ok": false,
@@ -27429,7 +27347,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.38,
+          "latency": 0.95,
           "code": 200,
           "tier": 0
         }
@@ -27446,7 +27364,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.78,
+          "latency": 1.7,
           "code": 200,
           "tier": 0
         }
@@ -27514,7 +27432,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.14,
+          "latency": 0.13,
           "code": 200,
           "tier": 0
         },
@@ -27542,7 +27460,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.46,
+          "latency": 0.45,
           "code": 200,
           "tier": 0
         }
@@ -27559,7 +27477,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.79,
           "code": 200,
           "tier": 0
         }
@@ -27575,9 +27493,9 @@
           "raw_name": "CND Film Middle School Channel",
           "raw_group": "其他",
           "probed": true,
-          "ok": false,
-          "latency": 1.4,
-          "code": 404,
+          "ok": true,
+          "latency": 1.23,
+          "code": 200,
           "tier": 1
         },
         {
@@ -27604,7 +27522,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.19,
+          "latency": 1.3,
           "code": 200,
           "tier": 0
         }
@@ -27655,9 +27573,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.87,
+          "latency": 0.82,
           "code": 200,
-          "tier": 1
+          "tier": 0
         },
         {
           "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
@@ -27683,7 +27601,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.43,
+          "latency": 2.68,
           "code": 200,
           "tier": 0
         }
@@ -27853,7 +27771,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 3.98,
+          "latency": 1.97,
           "code": 200,
           "tier": 0
         }
@@ -27870,7 +27788,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.55,
+          "latency": 1.97,
           "code": 200,
           "tier": 0
         }
@@ -27887,7 +27805,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.33,
+          "latency": 1.79,
           "code": 200,
           "tier": 0
         }
@@ -27904,7 +27822,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.32,
+          "latency": 1.7,
           "code": 200,
           "tier": 0
         }
@@ -27955,9 +27873,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.01,
+          "latency": 1.05,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -27972,7 +27890,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.7,
+          "latency": 0.98,
           "code": 200,
           "tier": 1
         }
@@ -27989,7 +27907,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.68,
+          "latency": 0.84,
           "code": 200,
           "tier": 0
         }
@@ -28006,9 +27924,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.81,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -28023,9 +27941,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.56,
+          "latency": 0.85,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -28040,9 +27958,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.51,
+          "latency": 0.79,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     },
@@ -28074,7 +27992,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.94,
+          "latency": 1.06,
           "code": 200,
           "tier": 0
         }
@@ -28084,17 +28002,6 @@
       "name": "Tonghua TV",
       "group": "其他",
       "lines": [
-        {
-          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
-          "src": "iptvorg备用",
-          "raw_name": "Tonghua TV",
-          "raw_group": "其他",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
-          "tier": 1
-        },
         {
           "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
           "src": "iptvorg备用",
@@ -28115,6 +28022,17 @@
           "ok": false,
           "latency": 1.28,
           "code": 567,
+          "tier": 2
+        },
+        {
+          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Tonghua TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
           "tier": 2
         }
       ]
@@ -28164,7 +28082,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.58,
+          "latency": 0.6,
           "code": 200,
           "tier": 0
         },
@@ -28175,7 +28093,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 4.76,
+          "latency": 5.03,
           "code": 200,
           "tier": 0
         },
@@ -28203,7 +28121,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.3,
+          "latency": 1.29,
           "code": 200,
           "tier": 0
         }
@@ -28220,7 +28138,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 2.75,
+          "latency": 3.35,
           "code": 200,
           "tier": 0
         }
@@ -28237,7 +28155,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.91,
+          "latency": 5.19,
           "code": 200,
           "tier": 0
         }
@@ -28254,7 +28172,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 1.7,
+          "latency": 1.63,
           "code": 200,
           "tier": 0
         }
@@ -28831,7 +28749,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.49,
+          "latency": 0.51,
           "code": 200,
           "tier": 0
         }
@@ -28848,7 +28766,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.5,
+          "latency": 1.53,
           "code": 200,
           "tier": 0
         }
@@ -29216,7 +29134,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 2.23,
+          "latency": 0.8,
           "code": 200,
           "tier": 0
         }
@@ -29233,7 +29151,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.71,
+          "latency": 0.53,
           "code": 200,
           "tier": 0
         }
@@ -29250,7 +29168,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.86,
+          "latency": 0.61,
           "code": 200,
           "tier": 0
         }
@@ -29673,7 +29591,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.51,
+          "latency": 0.56,
           "code": 200,
           "tier": 0
         }
@@ -29690,7 +29608,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.44,
+          "latency": 0.72,
           "code": 200,
           "tier": 0
         }
@@ -29707,7 +29625,7 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.08,
+          "latency": 0.14,
           "code": 200,
           "tier": 0
         }
@@ -29724,9 +29642,9 @@
           "raw_group": "其他",
           "probed": true,
           "ok": true,
-          "latency": 0.6,
+          "latency": 0.82,
           "code": 200,
-          "tier": 1
+          "tier": 0
         }
       ]
     }
