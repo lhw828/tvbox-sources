@@ -30,8 +30,8 @@ TVB亚洲武侠,https://cdn6.cc.cd/163189/yzwx
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
 七龙珠「动漫」,https://cdn.ttvb.eu.org/huya/11601966
 七龙珠「解说」,https://cdn.ttvb.eu.org/huya/25650806
-上虞文化影院,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
-上虞文化影院「老刘备」,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
+上虞文化影院,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
+上虞文化影院「vbsky备用」,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 中华小当家「动漫」,https://cdn.ttvb.eu.org/huya/11342413
 互扇巴掌大赛「其他」,https://cdn.ttvb.eu.org/huya/20072873
 京视剧场,http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227040/index.m3u8
@@ -76,7 +76,6 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 音乐速递「音乐」,https://cdn.ttvb.eu.org/huya/19439762
 风云.剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
 风云剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-风云剧场「vbsky备用」,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 龙华卡通,https://cdn.qd.je/163189/lhkt
 龙华日韩,https://cdn.qd.je/163189/lhrh
 龙华洋片,https://cdn.qd.je/163189/lhyp
