@@ -30,15 +30,15 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "白嫖",
-    "original": "https://play.iptv365.org/白嫖/api.json",
-    "tv_url": "https://play.iptv365.org/%E7%99%BD%E5%AB%96/api.json",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "南风",
     "original": "https://play.iptv365.org/南风/api.json",
     "tv_url": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "白嫖",
+    "original": "https://play.iptv365.org/白嫖/api.json",
+    "tv_url": "https://play.iptv365.org/%E7%99%BD%E5%AB%96/api.json",
     "rule": "中文路径编码"
   },
   {
@@ -60,16 +60,16 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "胜寒",
-    "original": "https://raw.bgithub.xyz/hanhan8127/TVBox/main/hanXC.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json",
-    "rule": "bgithub镜像→jsdelivr"
-  },
-  {
     "name": "乐哥短剧",
     "original": "https://github.moeyy.xyz/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/dj.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/lege0001/TVbox@refs/heads/main/TV/dj.json",
     "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
+    "name": "胜寒",
+    "original": "https://raw.bgithub.xyz/hanhan8127/TVBox/main/hanXC.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json",
+    "rule": "bgithub镜像→jsdelivr"
   },
   {
     "name": "supermeguo18ðŸˆ²",
@@ -90,22 +90,16 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "💎胜寒线路",
-    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/hanXC.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
     "name": "🚀老刘备线路",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "唐门-new(王二小)",
-    "original": "http://new.王二小放牛娃.top",
-    "tv_url": "http://new.xn--4kq62z5rby2qupq9ub.top",
-    "rule": "中文路径编码"
+    "name": "💎胜寒线路",
+    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/hanXC.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json",
+    "rule": "github(代理/raw)→jsdelivr"
   },
   {
     "name": "唐门-tvbox(王二小)",
@@ -117,12 +111,6 @@
     "name": "[聚盒] 高天流云",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
-    "name": "[聚盒] FongMI线路",
-    "original": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -141,6 +129,12 @@
     "name": "[聚盒] 心魔在线",
     "original": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json",
+    "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
+    "name": "[聚盒] FongMI线路",
+    "original": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -186,12 +180,6 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "[聚盒] 宝盒接口",
-    "original": "http://宝盒接口.top",
-    "tv_url": "http://xn--6orr3pi6g9uu.top",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "🚀老刘线路",
     "original": "https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
@@ -214,5 +202,11 @@
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json",
     "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
+    "name": "[聚盒] 宝盒接口",
+    "original": "http://宝盒接口.top",
+    "tv_url": "http://xn--6orr3pi6g9uu.top",
+    "rule": "中文路径编码"
   }
 ]
