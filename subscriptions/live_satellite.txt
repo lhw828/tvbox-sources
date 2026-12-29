@@ -10,11 +10,11 @@
 东南卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/DONGNHD/index.m3u8?gMac=unknown&livodToken=5fc20660dbcb940d20412d743ece597d91c8b06af193d6a9b81ad2781b1b8a54_1720509176_604800&fromCDN=ws
 东南卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225500/index.m3u8
 东南卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/dnwshd8m/8000000/mnf.m3u8
-东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+东方卫视「vbsky备用」,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 东方卫视「vbsky备用」,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视「vbsky备用」,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-东方卫视「vbsky备用」,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-东方卫视「vbsky备用」,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+东方卫视「vbsky备用」,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视「老刘备」,mitv://generationnexxxt.com:19806/10521db17e054dbeba85448ac091ae64
 东方卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=东方卫视
 东方卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=东方卫视4K
@@ -135,8 +135,7 @@
 山东卫视「iptvorg备用」,http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225804/index.m3u8
 山东卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/sdws8m/8000000/mnf.m3u8
 山东教育卫视,http://39.134.66.66/PLTV/88888888/224/3221225558/index.m3u8
-山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
-山西卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=山西卫视
+山西卫视,http://101.35.240.114:88/live.php?id=山西卫视
 山西卫视「老刘备」,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001038/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 山西卫视「老刘备」,http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221226009/index.m3u8
 山西卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225496/index.m3u8
@@ -165,6 +164,7 @@
 延边卫视「iptvorg备用」,http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8
 延边卫视「iptvorg备用」,http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8
 新疆卫视,http://101.35.240.114:88/live.php?id=新疆卫视
+新疆卫视「vbsky备用」,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 新疆卫视「老刘备」,http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw993550557_162751766/ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8?icpid=3&RTS=1668604377&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3
 新疆卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/XJWS/index.m3u8?gMac=unknown&livodToken=3b0868c32bc314dfdd41bf46f20a8179d1494db60d9ce810bb8e7be0ca092c84_1720509373_604800&fromCDN=ws
 新疆卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225582/index.m3u8
@@ -190,8 +190,7 @@
 江苏卫视「iptvorg备用」,http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8
 江苏卫视「iptvorg备用」,http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8
 江苏卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/jswshd8m/8000000/mnf.m3u8
-江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-江西卫视「老刘备」,mitv://generationnexxxt.com:19806/d3548b106a7d45b4972427c3a75135ab
+江西卫视,mitv://generationnexxxt.com:19806/d3548b106a7d45b4972427c3a75135ab
 江西卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=江西卫视
 江西卫视「老刘备」,http://[2409:8087:2001:20:2800:0:df6e:eb17]:80/ott.mobaibox.com/PLTV/4/224/3221228109/index.m3u8
 江西卫视「老刘备」,http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221225935/index.m3u8
@@ -220,15 +219,15 @@
 河南卫视「范明明」,http://58.248.112.205:8006/GD_CUCC/G_HENAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWZ%2Fm7n7CVTCrcobp4nZ6sZSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 河南卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws
 河南卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/hnwshd8m/8000000/mnf.m3u8
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+浙江卫视「老刘备」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「范明明」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「范明明」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+浙江卫视「akira网络」,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视「vbsky备用」,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视「vbsky备用」,http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-浙江卫视「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-浙江卫视「vbsky备用」,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-浙江卫视「akira网络」,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「老刘备」,mitv://generationnexxxt.com:19806/7bf4b3a65eaf421ab6d71bd8dcc4547a
 浙江卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=浙江卫视
 浙江卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=浙江卫视4K
@@ -252,8 +251,7 @@
 海南卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/HAINHD/index.m3u8?gMac=unknown&livodToken=337c9e24645beaea9e1dc2761e5d0e44cdce5dc90c3fedafcce5f9bde7faac9a_1720509432_604800&fromCDN=ws
 海南卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225530/index.m3u8
 海南卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/hainanwshd8m/8000000/mnf.m3u8
-深圳卫视,http://gmxw.7766.org:808/hls/45/index.m3u8
-深圳卫视「老刘备」,mitv://generationnexxxt.com:19806/b8c8ef10f65649c9a43388d771203f61
+深圳卫视,mitv://generationnexxxt.com:19806/b8c8ef10f65649c9a43388d771203f61
 深圳卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=深圳卫视
 深圳卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=深圳卫视4K
 深圳卫视「老刘备」,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001342/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -280,10 +278,10 @@
 湖北卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/HUBEIHD/index.m3u8?gMac=unknown&livodToken=b8f876f4b394029039b5d1733070c8731bc880530b0fb975397a5eeb37ca0cec_1720508906_604800&fromCDN=ws
 湖北卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225569/index.m3u8
 湖北卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/hubeiws8m/8000000/mnf.m3u8
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视「iptvorg备用」,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视「akira网络」,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视「vbsky备用」,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视「vbsky备用」,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视「iptvorg备用」,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视「老刘备」,mitv://generationnexxxt.com:19806/45dc7947c5574ebfb0e68e5d0a537ed0
 湖南卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=湖南卫视
 湖南卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=湖南卫视4K
